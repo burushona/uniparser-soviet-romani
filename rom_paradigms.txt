@@ -85,7 +85,7 @@
  -flex: .эн|те//.эн|тэ//.ен|те//.ень|те//.энь|те
   gramm: pl,imp
   gloss: 2PL|IMP
- -flex: .эндой//.эндой//.ындой
+ -flex: .эндой//.ындой
   gramm: conv
   gloss: CONV
  paradigm: Preverbs
@@ -1198,7 +1198,6 @@
  -flex: .ы|я//.и|я//.э|я//.е|я
   gramm: 3,sg,pst
   gloss: PST|3SG
-  paradigm: Preverbs
  -flex: .ы|ям//.и|ям//.э|ям
   gramm: 1,pl,pst
   gloss: PST|1PL
@@ -1419,16 +1418,16 @@
   gloss: PRS.3PL
  -flex: .ём
   gramm: 1,sg,pst
-  gloss: PST|1SG
+  gloss: PST.1SG
  -flex: .ян
   gramm: 2,sg,pst
-  gloss: PST|2SG
+  gloss: PST.2SG
  -flex: .я
   gramm: 3,sg,pst
-  gloss: PST|3SG
+  gloss: PST.3SG
  -flex: .ям
   gramm: 1,pl,pst
-  gloss: PST|1PL
+  gloss: PST.1PL
  -flex: .н|э
   gramm: 2,pl,pst
   gloss: PST|2PL
@@ -3423,7 +3422,7 @@
  -flex: .эс<.>
   gramm: obl,sg
   gloss: OBL.SG
- -flex: .|са
+ -flex: .са
   gramm: sg,ins
   gloss: INS.SG
  paradigm: N1-case
