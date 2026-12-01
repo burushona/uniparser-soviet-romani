@@ -1,4 +1,4 @@
-﻿-lexeme
+-lexeme
  lex: бесчястно
  stem: бесчястн.
  gramm: Adj
@@ -917,7 +917,7 @@
  trans_en: which
 
 -lexeme
- lex: кицы.
+ lex: кицы
  stem: кицы.//кицык.
  gramm: PRON
  paradigm: ZERO
@@ -926,7 +926,7 @@
  trans_en: how.many
 
 -lexeme
- lex: адакицы.
+ lex: адакицы
  stem: адакицы.//адакицык.
  gramm: PRON
  paradigm: ZERO
@@ -2150,15 +2150,6 @@
  gloss: recognize
  trans_ru: узнать
  trans_en: recognize
-
--lexeme
- lex: газдэл
- stem: газд.//гозд.
- gramm: V
- paradigm: V5
- gloss: lift
- trans_ru: поднимать
- trans_en: lift
 
 -lexeme
  lex: ганэл
@@ -5020,7 +5011,7 @@
  trans_en:
 
 -lexeme
- lex: нартыс.
+ lex: нартысол
  stem: нартыс.
  gramm: V
  paradigm: V10
@@ -5534,7 +5525,7 @@
  trans_en: answer
 
 -lexeme
- lex: отвечать.
+ lex: отвечать
  stem: отвечают.//ответить.
  gramm: V
  paradigm: ZERO
@@ -5967,6 +5958,7 @@
  trans_ru: пестрить
  trans_en: be colorful
 
+-lexeme
  lex: печяткирэл
  stem: печяткир.//печаткир.
  gramm: V
@@ -5975,6 +5967,7 @@
  trans_ru: печатать
  trans_en: print
 
+-lexeme
  lex: печятынэл
  stem: печятын.//печят.
  gramm: V
@@ -6318,14 +6311,14 @@
  trans_en: give, serve
 
 -lexeme
- lex: подар.
+ lex: подарэл
  stem: подар.
  gramm: V
  paradigm: V3
  paradigm: V8
  gloss: STEM
- trans_ru:
- trans_en:
+ trans_ru: побояться
+ trans_en: fear
 
 -lexeme
  lex: подаринэл
@@ -6382,13 +6375,13 @@
  trans_en: prepare
 
 -lexeme
- lex: подгэ.
- stem: подгэ.
+ lex: подджял
+ stem: поддж.//подгэ.
  gramm: V
  paradigm: V4
  gloss: STEM
- trans_ru:
- trans_en:
+ trans_ru: подойти
+ trans_en: approach
 
 -lexeme
  lex: подджял
@@ -8769,15 +8762,6 @@
  trans_en: miss
 
 -lexeme
- lex: копинэл
- stem: копин.//коп.
- gramm: V
- paradigm: V3
- gloss: save_up
- trans_ru: копить
- trans_en: save up
-
--lexeme
  lex: скхарэл
  stem: скхар.
  gramm: V
@@ -8938,15 +8922,6 @@
  gloss: run_away
  trans_ru: сбежать
  trans_en: run away
-
--lexeme
- lex: споринэл
- stem: спорин.//спор.
- gramm: V
- paradigm: V3
- gloss: argue
- trans_ru: спорить
- trans_en: argue
 
 -lexeme
  lex: спхандэл
@@ -9676,7 +9651,7 @@
  stem: ужакир.
  gramm: V
  paradigm: V3
- gloss:wait
+ gloss: wait
  trans_ru: ждать
  trans_en: wait
 
@@ -9914,16 +9889,6 @@
  gloss: learn
  trans_ru: узнать
  trans_en: learn, recognize
-
--lexeme
- lex: упиринэл
- stem: упирин.//упир.
- gramm: V
- paradigm: V3
- gloss: rest_against
- trans_ru: упирать
- trans_en: rest against
-
 
 -lexeme
  lex: фрэнтынэл
@@ -10442,7 +10407,7 @@
 
 -lexeme
  lex: ячявэл
- stem: ячяв.//ачяв.//ачя.//ачьяв./аччя.//ачья.
+ stem: ячяв.//ачяв.//ачя.//ачьяв.//аччя.//ачья.
  gramm: V
  paradigm: V3
  gloss: leave
@@ -12465,6 +12430,7 @@
  trans_ru: гимназия
  trans_en: gymnasium
 
+-lexeme
  lex: гиндало
  stem: гиндал.//глындал.
  gramm: N
@@ -12874,7 +12840,7 @@
  trans_en: non-Rom
 
 -lexeme
- lex: дандвар.
+ lex: дандвари
  stem: дандвар.
  gramm: N
  paradigm: N12
@@ -13073,7 +13039,7 @@
 
 -lexeme
  lex: дзэт
- stem: дзэт./зэт.//дзэд.
+ stem: дзэт.//зэт.//дзэд.
  gramm: N
  paradigm: N1
  paradigm: N3
@@ -14724,7 +14690,7 @@
  paradigm: N3
  gloss: collective
  trans_ru: коллектив
- trans_en:collective
+ trans_en: collective
 
 -lexeme
  lex: коллективизация
@@ -14803,7 +14769,7 @@
  stem: колхозариц.
  gramm: N
  paradigm: N13
- gloss: collective farmer
+ gloss: collective_farmer
  trans_ru: колхозница
  trans_en: collective farmer
 
@@ -14812,7 +14778,7 @@
  stem: колхозник.
  gramm: N
  paradigm: N3
- gloss: collective farmer
+ gloss: collective_farmer
  trans_ru: колхозник
  trans_en: collective farmer
 
@@ -14821,7 +14787,7 @@
  stem: колхозниц.
  gramm: N
  paradigm: N13
- gloss: collective farmer
+ gloss: collective_farmer
  trans_ru: колхозница
  trans_en: collective farmer
 
@@ -16448,7 +16414,7 @@
  trans_en: Menshevik
 
 -lexeme
- lex: мероприяти.
+ lex: мероприятиё
  stem: мероприяти.
  gramm: N
  paradigm: N11
@@ -16551,7 +16517,7 @@
  lex: мирикля
  stem: мирикл.
  gramm: N
- paradigm: N2 
+ paradigm: N2
  paradigm: N12
  gloss: bead
  trans_ru: бусы
@@ -17443,7 +17409,7 @@
 
 -lexeme
  lex: овошшё
- stem: овошш.
+ stem: овошш.//овощ.
  gramm: N
  paradigm: N3
  gloss: vegetable
@@ -17730,7 +17696,7 @@
  trans_en: water
 
 -lexeme
- lex: панасенк.
+ lex: панасенко
  stem: панасенк.
  gramm: N
  paradigm: N3
@@ -18938,7 +18904,7 @@
  trans_en: Pushkin
 
 -lexeme
- lex: пушум.
+ lex: пушум
  stem: пушум.
  gramm: N
  paradigm: N11
@@ -19287,16 +19253,6 @@
  gloss: tale
  trans_ru: рассказ
  trans_en: tale
-
--lexeme
- lex: растени.
- stem: растени.
- gramm: N
- paradigm: N1
- paradigm: N3
- gloss: plant
- trans_ru: растение
- trans_en: plant
 
 -lexeme
  lex: расходо
@@ -20038,7 +19994,7 @@
  trans_en: sector
 
 -lexeme
- lex: секци.
+ lex: секция
  stem: секци.//секцы.
  gramm: N
  paradigm: N13
@@ -20065,7 +20021,7 @@
  trans_en: family
 
 -lexeme
- lex: сем.
+ lex: семя
  stem: сем.//семян.
  gramm: N
  paradigm: N10
@@ -21462,7 +21418,7 @@
  paradigm: N3
  gloss: oppressor
  trans_ru: угнетатель
- trans_en:oppressor
+ trans_en: oppressor
 
 -lexeme
  lex: ударо
@@ -21763,7 +21719,7 @@
  trans_en: apron
 
 -lexeme
- lex: фаурн.
+ lex: фаурна
  stem: фаурн.
  gramm: N
  paradigm: N12
@@ -22016,7 +21972,7 @@
  trans_en: window
 
 -lexeme
- lex: хабэ.
+ lex: хабэ
  stem: хабэ.//хабэн.//хабн.
  gramm: N
  paradigm: N5
@@ -22638,7 +22594,7 @@
  trans_en: private trader
 
 -lexeme
- lex: чячипэ.
+ lex: чячипэ
  stem: чячипэ.//чячипэн.//чячипн.
  gramm: N
  paradigm: N5
@@ -22692,7 +22648,7 @@
  trans_en: theft
 
 -lexeme
- lex: чёрорипэ.
+ lex: чёрорипэ
  stem: чёрорипэ.//чёрорипэн.//чёрорипн.
  gramm: N
  paradigm: N5
@@ -22944,7 +22900,7 @@
  trans_en: noise
 
 -lexeme
- lex: шуныбэ.
+ lex: шуныбэ
  stem: шуныбэ.//шуныбэн.//шуныбн.
  gramm: N
  paradigm: N5
@@ -22989,7 +22945,7 @@
  trans_en: awl
 
 -lexeme
- lex: шылыпэ.
+ lex: шылыпэ
  stem: шылыпэ.//шылыпэн.//шылыпн.
  gramm: N
  paradigm: N5
@@ -23350,7 +23306,7 @@
  trans_en: peas
 
 -lexeme
- lex: ґэрой.
+ lex: ґэрой
  stem: ґэрой.//ґэр.//гэрой.//гэр.
  gramm: N
  paradigm: N11
@@ -24023,7 +23979,7 @@
  stem: горд.
  gramm: Adj
  paradigm: Adj2
- gloss:proud
+ gloss: proud
  trans_ru: гордый
  trans_en: proud
 
@@ -24437,7 +24393,7 @@
  stem: кажн.
  gramm: Adj
  paradigm: Adj2
- gloss:every
+ gloss: every
  trans_ru: каждый
  trans_en: every
 
@@ -24620,15 +24576,6 @@
  gloss: Kozharsky
  trans_ru: Кожарский
  trans_en: Kozharsky
-
--lexeme
- lex: коллективно
- stem: коллективн.
- gramm: Adj
- paradigm: Adj2
- gloss: collective
- trans_ru: коллективный
- trans_en: collective
 
 -lexeme
  lex: колониально
@@ -26260,7 +26207,7 @@
 
 -lexeme
  lex: сувнакуно
- stem: сувнакун.\\совнакун.
+ stem: сувнакун.//совнакун.
  gramm: Adj
  paradigm: Adj1
  gloss: golden
@@ -27057,7 +27004,7 @@
 
 -lexeme
  lex: фэдыр
- stem: фэдыр.//фэдыдыр.
+ stem: фэдыр.//фэдыдыр.//фэдэдыр.
  gramm: Adj
  paradigm: ZERO
  gloss: better.COMP
@@ -27074,7 +27021,7 @@
  trans_en: more
 
 -lexeme
- lex: куч.
+ lex: куч
  stem: куч.
  gramm: Adj
  paradigm: ZERO
@@ -27083,7 +27030,7 @@
  trans_en: expensive, good
 
 -lexeme
- lex: хор.
+ lex: хор
  stem: хор.
  gramm: Adj
  paradigm: ZERO
@@ -27092,7 +27039,7 @@
  trans_en: deep
 
 -lexeme
- lex: ґара.
+ lex: ґара
  stem: ґара.//гара.//ґар.//гар.
  gramm: Adv
  paradigm: ZERO
@@ -27101,7 +27048,7 @@
  trans_en: long ago
 
 -lexeme
- lex: кя.
+ lex: кя
  stem: кя.
  gramm: Adv
  paradigm: ZERO
@@ -27110,7 +27057,7 @@
  trans_en: very
 
 -lexeme
- lex: гараз.
+ lex: гараз
  stem: гараз.
  gramm: Adv
  paradigm: ZERO
@@ -27119,7 +27066,7 @@
  trans_en: very
 
 -lexeme
- lex: сыго.
+ lex: сыго
  stem: сыго.//сыг.
  gramm: Adv
  paradigm: ZERO
@@ -27128,7 +27075,16 @@
  trans_en: fast
 
 -lexeme
- lex: уклисто.
+ lex: сыго
+ stem: сыг.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: fast
+ trans_ru: быстрый
+ trans_en: fast
+
+-lexeme
+ lex: уклисто
  stem: уклисто.//уклистэ.
  gramm: Adv
  paradigm: ZERO
@@ -27137,7 +27093,7 @@
  trans_en: astride
 
 -lexeme
- lex: мишто.
+ lex: мишто
  stem: мишто.//мишт.
  gramm: Adv
  paradigm: ZERO
@@ -27146,7 +27102,7 @@
  trans_en: well
 
 -lexeme
- lex: доста.
+ lex: доста
  stem: доста.
  gramm: Adv
  paradigm: ZERO
@@ -27155,7 +27111,7 @@
  trans_en: enough
 
 -lexeme
- lex: палором.
+ lex: палором
  stem: палором.
  gramm: Adv
  paradigm: ZERO
@@ -27164,7 +27120,7 @@
  trans_en: married
 
 -lexeme
- lex: совсем.
+ lex: совсем
  stem: совсем.
  gramm: Adv
  paradigm: ZERO
@@ -27173,16 +27129,16 @@
  trans_en: totally
 
 -lexeme
- lex: душло.
- stem: душло.
- gramm: Adv
- paradigm: ZERO
+ lex: душло
+ stem: душло.//душл.
+ gramm: Adj
+ paradigm: Adj1
  gloss: seen
- trans_ru: видно
+ trans_ru: видный
  trans_en: seen
 
 -lexeme
- lex: кана.
+ lex: кана
  stem: акана.//кана.//акакана.//какана.
  gramm: Adv
  paradigm: ZERO
@@ -27191,7 +27147,7 @@
  trans_en: now
 
 -lexeme
- lex: отэнчя.
+ lex: отэнчя
  stem: отэнчя.//отэнча.
  gramm: Adv
  paradigm: ZERO
@@ -27200,7 +27156,7 @@
  trans_en: then
 
 -lexeme
- lex: потом.
+ lex: потом
  stem: потом.
  gramm: Adv
  paradigm: ZERO
@@ -27209,7 +27165,7 @@
  trans_en: then
 
 -lexeme
- lex: тогда.
+ lex: тогда
  stem: тогда.
  gramm: Adv
  paradigm: ZERO
@@ -27218,7 +27174,7 @@
  trans_en: then
 
 -lexeme
- lex: тоды.
+ lex: тоды
  stem: тоды.
  gramm: Adv
  paradigm: ZERO
@@ -27236,7 +27192,7 @@
  trans_en: once
 
 -lexeme
- lex: дадывэс.
+ lex: дадывэс
  stem: дадывэс.//ададывэс.
  gramm: Adv
  paradigm: ZERO
@@ -27245,7 +27201,7 @@
  trans_en: today
 
 -lexeme
- lex: дур.
+ lex: дур
  stem: дур.
  gramm: Adv
  paradigm: ZERO
@@ -27261,7 +27217,7 @@
  gloss: from_far_away
  trans_ru: издалека
  trans_en: from far away
- 
+
 -lexeme
  lex: пэзал
  stem: пэзал.//прэзал.
@@ -27272,7 +27228,7 @@
  trans_en: by foot
 
 -lexeme
- lex: андрэ.
+ lex: андрэ
  stem: андрэ.
  gramm: Adv
  paradigm: ZERO
@@ -27281,7 +27237,7 @@
  trans_en: inside
 
 -lexeme
- lex: аври.
+ lex: аври
  stem: аври.//яври.
  gramm: Adv
  paradigm: ZERO
@@ -27613,7 +27569,7 @@
  gloss: so
  trans_ru: вот
  trans_en: so
- 
+
 -lexeme
  lex: энакэ
  stem: энакэ.
@@ -27622,7 +27578,7 @@
  gloss: so
  trans_ru: вот
  trans_en: so
- 
+
 -lexeme
  lex: всегда
  stem: всегда.
@@ -27727,7 +27683,7 @@
  stem: паладава.//палодова.//палодава.
  gramm: Conj
  paradigm: ZERO
- gloss: that’s why
+ gloss: that_is_why
  trans_ru: поэтому
  trans_en: that’s why
 
@@ -27977,9 +27933,9 @@
 -lexeme
  lex: би
  stem: би.
- gramm: +car
+ gramm: Prep
  paradigm: ZERO
- gloss: CAR
+ gloss: without
  trans_ru: без
  trans_en: without
 
@@ -28182,7 +28138,7 @@
  gloss: thirty
  trans_ru: тридцать
  trans_en: thirty
- 
+
 -lexeme
  lex: триндэша
  stem: триндэша.
@@ -28191,7 +28147,7 @@
  gloss: thirty
  trans_ru: тридцать
  trans_en: thirty
- 
+
 -lexeme
  lex: саранда
  stem: саранда.
@@ -28200,7 +28156,7 @@
  gloss: fourty
  trans_ru: сорок
  trans_en: fourty
- 
+
 -lexeme
  lex: штардэша
  stem: штардэша.
@@ -28209,7 +28165,7 @@
  gloss: fourty
  trans_ru: сорок
  trans_en: fourty
- 
+
 -lexeme
  lex: пандждэша
  stem: пандждэша.//панчдэша.
@@ -28218,7 +28174,7 @@
  gloss: fifty
  trans_ru: пятьдесят
  trans_en: fifty
- 
+
 -lexeme
  lex: шовдэша
  stem: шовдэша.
@@ -28227,7 +28183,7 @@
  gloss: sixty
  trans_ru: шестьдесят
  trans_en: sixty
- 
+
 -lexeme
  lex: эфтадэша
  stem: эфтадэша.//ефтадэша.
@@ -28236,7 +28192,7 @@
  gloss: seventy
  trans_ru: семьдесят
  trans_en: seventy
- 
+
 -lexeme
  lex: охтодэша
  stem: охтодэша.
@@ -28263,3 +28219,3117 @@
  gloss: back
  trans_ru: спина
  trans_en: back
+
+-lexeme
+ lex: глина
+ stem: глин.
+ gramm: N
+ paradigm: N13
+ gloss: clay
+ trans_ru: глина
+ trans_en: clay
+
+-lexeme
+ lex: Китаё
+ stem: кита.
+ gramm: N,PN,topn
+ paradigm: N3
+ gloss: China
+ trans_ru: Китай
+ trans_en: China
+
+-lexeme
+ lex: микробо
+ stem: микроб.
+ gramm: N
+ paradigm: N3
+ gloss: microbe
+ trans_ru: микроб
+ trans_en: microbe
+
+-lexeme
+ lex: агитацыя
+ stem: агитацы.
+ gramm: N
+ paradigm: N13
+ gloss: agitation
+ trans_ru: агитация
+ trans_en: agitation
+
+-lexeme
+ lex: гробо
+ stem: гроб.
+ gramm: N
+ paradigm: N3
+ gloss: coffin
+ trans_ru: гроб
+ trans_en: coffin
+
+-lexeme
+ lex: польза
+ stem: польз.
+ gramm: N
+ paradigm: N13
+ gloss: benefit
+ trans_ru: польза
+ trans_en: benefit
+
+-lexeme
+ lex: проливо
+ stem: пролив.
+ gramm: N
+ paradigm: N3
+ gloss: strait
+ trans_ru: пролив
+ trans_en: strait
+
+-lexeme
+ lex: Алексеё
+ stem: алексе.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Aleksey
+ trans_ru: Алексей
+ trans_en: Aleksey
+
+-lexeme
+ lex: забастовка
+ stem: забастовк.
+ gramm: N
+ paradigm: N13
+ gloss: strike
+ trans_ru: забастовка
+ trans_en: strike
+
+-lexeme
+ lex: зашшита
+ stem: зашшит.
+ gramm: N
+ paradigm: N13
+ gloss: defence
+ trans_ru: защита
+ trans_en: defence
+
+-lexeme
+ lex: миллиардо
+ stem: миллиард.
+ gramm: N
+ paradigm: N3
+ gloss: billion
+ trans_ru: миллиард
+ trans_en: billion
+
+-lexeme
+ lex: азбука
+ stem: азбук.
+ gramm: N
+ paradigm: N13
+ gloss: alphabet
+ trans_ru: азбука
+ trans_en: alphabet
+
+-lexeme
+ lex: одёжа
+ stem: одёж.//одеж.
+ gramm: N
+ paradigm: N13
+ gloss: clothes
+ trans_ru: одежда
+ trans_en: clothes
+
+-lexeme
+ lex: охота
+ stem: охот.
+ gramm: N
+ paradigm: N13
+ gloss: hunt
+ trans_ru: охота
+ trans_en: hunt
+
+-lexeme
+ lex: транспорто
+ stem: транспорт.
+ gramm: N
+ paradigm: N3
+ gloss: transport
+ trans_ru: транспорт
+ trans_en: transport
+
+-lexeme
+ lex: успехо
+ stem: успех.
+ gramm: N
+ paradigm: N3
+ gloss: success
+ trans_ru: успех
+ trans_en: success
+
+-lexeme
+ lex: фаза
+ stem: фаз.
+ gramm: N
+ paradigm: N13
+ gloss: phase
+ trans_ru: фаза
+ trans_en: phase
+
+-lexeme
+ lex: Гвинея
+ stem: гвине.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Guinea
+ trans_ru: Гвинея
+ trans_en: Guinea
+
+-lexeme
+ lex: плуго
+ stem: плуг.
+ gramm: N
+ paradigm: N3
+ gloss: plough
+ trans_ru: плуг
+ trans_en: plough
+
+-lexeme
+ lex: погода
+ stem: погод.
+ gramm: N
+ paradigm: N13
+ gloss: weather
+ trans_ru: погода
+ trans_en: weather
+
+-lexeme
+ lex: антирелигиозно
+ stem: антирелигиозн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: anti-religious
+ trans_ru: антирелигиозный
+ trans_en: anti-religious
+
+-lexeme
+ lex: бумага
+ stem: бумаг.
+ gramm: N
+ paradigm: N13
+ gloss: paper
+ trans_ru: бумага
+ trans_en: paper
+
+-lexeme
+ lex: западо
+ stem: запад.
+ gramm: N
+ paradigm: N3
+ gloss: west
+ trans_ru: запад
+ trans_en: west
+
+-lexeme
+ lex: Индия
+ stem: инди.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: India
+ trans_ru: Индия
+ trans_en: India
+
+-lexeme
+ lex: пункто
+ stem: пункт.
+ gramm: N
+ paradigm: N3
+ gloss: point
+ trans_ru: пункт
+ trans_en: point
+
+-lexeme
+ lex: слоё
+ stem: сло.
+ gramm: N
+ paradigm: N3
+ gloss: layer
+ trans_ru: слой
+ trans_en: layer
+
+-lexeme
+ lex: секретарё
+ stem: секретар.
+ gramm: N
+ paradigm: N3
+ gloss: secretary
+ trans_ru: секретарь
+ trans_en: secretary
+
+-lexeme
+ lex: сентябрё
+ stem: сентябр.
+ gramm: N
+ paradigm: N3
+ gloss: September
+ trans_ru: сентябрь
+ trans_en: September
+
+-lexeme
+ lex: вешш
+ stem: вешш.
+ gramm: N
+ paradigm: N14
+ gloss: thing
+ trans_ru: вещь
+ trans_en: thing
+
+-lexeme
+ lex: возможность
+ stem: возможность.//возможност.
+ gramm: N
+ paradigm: N14
+ gloss: possibility
+ trans_ru: возможность
+ trans_en: possibility
+
+-lexeme
+ lex: мысль
+ stem: мысль.//мысл.
+ gramm: N
+ paradigm: N14
+ gloss: thought
+ trans_ru: мысль
+ trans_en: thought
+
+-lexeme
+ lex: ноябрё
+ stem: ноябр.
+ gramm: N
+ paradigm: N3
+ gloss: November
+ trans_ru: ноябрь
+ trans_en: November
+
+-lexeme
+ lex: премия
+ stem: преми.
+ gramm: N
+ paradigm: N13
+ gloss: prize
+ trans_ru: премия
+ trans_en: prize
+
+-lexeme
+ lex: уроко
+ stem: урок.
+ gramm: N
+ paradigm: N3
+ gloss: lesson
+ trans_ru: урок
+ trans_en: lesson
+
+-lexeme
+ lex: Францыя
+ stem: францы.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: France
+ trans_ru: Франция
+ trans_en: France
+
+-lexeme
+ lex: эксплоатацыя
+ stem: эксплоатацы.
+ gramm: N
+ paradigm: N13
+ gloss: exploitation
+ trans_ru: эксплуатация
+ trans_en: exploitation
+
+-lexeme
+ lex: астрономо
+ stem: астроном.
+ gramm: N
+ paradigm: N3
+ gloss: astronomer
+ trans_ru: астроном
+ trans_en: astronomer
+
+-lexeme
+ lex: белка
+ stem: белк.
+ gramm: N
+ paradigm: N13
+ gloss: squirrel
+ trans_ru: белка
+ trans_en: squirrel
+
+-lexeme
+ lex: Захаро
+ stem: захар.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Zakhar
+ trans_ru: Захар
+ trans_en: Zakhar
+
+-lexeme
+ lex: корзина
+ stem: корзин.
+ gramm: N
+ paradigm: N13
+ gloss: basket
+ trans_ru: корзина
+ trans_en: basket
+
+-lexeme
+ lex: лестница
+ stem: лестниц.
+ gramm: N
+ paradigm: N13
+ gloss: stairs
+ trans_ru: лестница
+ trans_en: stairs
+
+-lexeme
+ lex: нефть
+ stem: нефть.//нефт.
+ gramm: N
+ paradigm: N14
+ gloss: oil
+ trans_ru: нефть
+ trans_en: oil
+
+-lexeme
+ lex: ошибка
+ stem: ошибк.
+ gramm: N
+ paradigm: N13
+ gloss: mistake
+ trans_ru: ошибка
+ trans_en: mistake
+
+-lexeme
+ lex: дворцо
+ stem: дворц.
+ gramm: N
+ paradigm: N3
+ gloss: palace
+ trans_ru: дворец
+ trans_en: palace
+
+-lexeme
+ lex: Емельяно
+ stem: емельян.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Emelyan
+ trans_ru: Емельян
+ trans_en: Emelyan
+
+-lexeme
+ lex: команда
+ stem: команд.
+ gramm: N
+ paradigm: N13
+ gloss: team
+ trans_ru: команда
+ trans_en: team
+
+-lexeme
+ lex: Оренбурго
+ stem: оренбург.
+ gramm: N,PN,topn
+ paradigm: N3
+ gloss: Orenburg
+ trans_ru: Оренбург
+ trans_en: Orenburg
+
+-lexeme
+ lex: очередь
+ stem: очередь.//очеред.
+ gramm: N
+ paradigm: N14
+ gloss: queue
+ trans_ru: очередь
+ trans_en: queue
+
+-lexeme
+ lex: арестанто
+ stem: арестант.
+ gramm: N
+ paradigm: N3
+ gloss: prisoner
+ trans_ru: арестант
+ trans_en: prisoner
+
+-lexeme
+ lex: букварё
+ stem: буквар.
+ gramm: N
+ paradigm: N3
+ gloss: primer
+ trans_ru: букварь
+ trans_en: primer
+
+-lexeme
+ lex: клеверо
+ stem: клевер.
+ gramm: N
+ paradigm: N3
+ gloss: clover
+ trans_ru: клевер
+ trans_en: clover
+
+-lexeme
+ lex: монахо
+ stem: монах.
+ gramm: N
+ paradigm: N3
+ gloss: monk
+ trans_ru: монах
+ trans_en: monk
+
+-lexeme
+ lex: особа
+ stem: особ.
+ gramm: N
+ paradigm: N13
+ gloss: person
+ trans_ru: особа
+ trans_en: person
+
+-lexeme
+ lex: списко
+ stem: списк.
+ gramm: N
+ paradigm: N3
+ gloss: list
+ trans_ru: список
+ trans_en: list
+
+-lexeme
+ lex: студия
+ stem: студи.
+ gramm: N
+ paradigm: N13
+ gloss: studio
+ trans_ru: студия
+ trans_en: studio
+
+-lexeme
+ lex: французо
+ stem: француз.
+ gramm: N
+ paradigm: N3
+ gloss: Frenchman
+ trans_ru: француз
+ trans_en: Frenchman
+
+-lexeme
+ lex: издательство
+ stem: издательств.
+ gramm: N
+ paradigm: N3
+ gloss: publisher
+ trans_ru: издательство
+ trans_en: publisher
+
+-lexeme
+ lex: дывэсэ
+ stem: дывэсэ.
+ gramm: Adv
+ paradigm: ZERO
+ gloss: by_day
+ trans_ru: днём
+ trans_en: in the daytime
+
+-lexeme
+ lex: дад
+ stem: дадо.
+ gramm: N,m,voc,sg
+ paradigm: ZERO
+ gloss: father.VOC
+ trans_ru: отец
+ trans_en: father
+
+-lexeme
+ lex: биби
+ stem: бибо.
+ gramm: N,f,voc,sg
+ paradigm: ZERO
+ gloss: aunt.VOC
+ trans_ru: тётя
+ trans_en: aunt
+
+-lexeme
+ lex: бори
+ stem: боро.
+ gramm: N,f,voc,sg
+ paradigm: ZERO
+ gloss: daughter_in_law.VOC
+ trans_ru: невестка
+ trans_en: daughter-in-law
+
+-lexeme
+ lex: мами
+ stem: мамо.
+ gramm: N,f,voc,sg
+ paradigm: ZERO
+ gloss: grandmother.VOC
+ trans_ru: бабушка
+ trans_en: grandmother
+
+-lexeme
+ lex: корнеплодо
+ stem: корнеплод.
+ gramm: N
+ paradigm: N3
+ gloss: root_crop
+ trans_ru: корнеплод
+ trans_en: root crop
+
+-lexeme
+ lex: Крымо
+ stem: крым.
+ gramm: N,PN,topn
+ paradigm: N3
+ gloss: Crimea
+ trans_ru: Крым
+ trans_en: Crimea
+
+-lexeme
+ lex: медно
+ stem: медн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: copper
+ trans_ru: медный
+ trans_en: copper
+
+-lexeme
+ lex: Минку
+ stem: минку.
+ gramm: N,PN
+ paradigm: ZERO
+ gloss: Minku
+ trans_ru: Минку
+ trans_en: Minku
+
+-lexeme
+ lex: Пепе
+ stem: пепе.
+ gramm: N,PN
+ paradigm: ZERO
+ gloss: Pepe
+ trans_ru: Пепе
+ trans_en: Pepe
+
+-lexeme
+ lex: похожо
+ stem: похож.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: similar
+ trans_ru: похожий
+ trans_en: similar
+
+-lexeme
+ lex: при
+ stem: при.
+ gramm: Prep,rus
+ paradigm: ZERO
+ gloss: at
+ trans_ru: при
+ trans_en: at
+
+-lexeme
+ lex: проценто
+ stem: процент.
+ gramm: N
+ paradigm: N3
+ gloss: percent
+ trans_ru: процент
+ trans_en: percent
+
+-lexeme
+ lex: Пугачёво
+ stem: пугачёв.//пугачев.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Pugachev
+ trans_ru: Пугачёв
+ trans_en: Pugachev
+
+-lexeme
+ lex: Туё
+ stem: ту.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Tuyo
+ trans_ru: Туё
+ trans_en: Tuyo
+
+-lexeme
+ lex: везде
+ stem: везде.
+ gramm: Adv,rus
+ paradigm: ZERO
+ gloss: everywhere
+ trans_ru: везде
+ trans_en: everywhere
+
+-lexeme
+ lex: глава
+ stem: глав.
+ gramm: N
+ paradigm: N13
+ gloss: chapter
+ trans_ru: глава
+ trans_en: chapter/head
+
+-lexeme
+ lex: гняздо
+ stem: гнязд.
+ gramm: N
+ paradigm: N3
+ gloss: nest
+ trans_ru: гнездо
+ trans_en: nest
+
+-lexeme
+ lex: Демьяно
+ stem: демьян.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Demyan
+ trans_ru: Демьян
+ trans_en: Demyan
+
+-lexeme
+ lex: деталь
+ stem: деталь.//детал.
+ gramm: N
+ paradigm: N14
+ gloss: detail
+ trans_ru: деталь
+ trans_en: detail
+
+-lexeme
+ lex: клетка
+ stem: клетк.
+ gramm: N
+ paradigm: N13
+ gloss: cage
+ trans_ru: клетка
+ trans_en: cage
+
+-lexeme
+ lex: контролё
+ stem: контрол.
+ gramm: N
+ paradigm: N3
+ gloss: control
+ trans_ru: контроль
+ trans_en: control
+
+-lexeme
+ lex: коридоро
+ stem: коридор.
+ gramm: N
+ paradigm: N3
+ gloss: corridor
+ trans_ru: коридор
+ trans_en: corridor
+
+-lexeme
+ lex: либо
+ stem: либо.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: or
+ trans_ru: либо
+ trans_en: or
+
+-lexeme
+ lex: Лёшка
+ stem: лёшк.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Lyoshka
+ trans_ru: Лёшка
+ trans_en: Lyoshka
+
+-lexeme
+ lex: общё
+ stem: общ.//обшш.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: common
+ trans_ru: общий
+ trans_en: common
+
+-lexeme
+ lex: Пося
+ stem: пос.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Posya
+ trans_ru: Пося
+ trans_en: Posya
+
+-lexeme
+ lex: практика
+ stem: практик.
+ gramm: N
+ paradigm: N13
+ gloss: practice
+ trans_ru: практика
+ trans_en: practice
+
+-lexeme
+ lex: случаё
+ stem: случа.
+ gramm: N
+ paradigm: N3
+ gloss: case
+ trans_ru: случай
+ trans_en: case
+
+-lexeme
+ lex: факто
+ stem: факт.
+ gramm: N
+ paradigm: N3
+ gloss: fact
+ trans_ru: факт
+ trans_en: fact
+
+-lexeme
+ lex: акто
+ stem: акт.
+ gramm: N
+ paradigm: N3
+ gloss: act
+ trans_ru: акт
+ trans_en: act
+
+-lexeme
+ lex: андрал
+ stem: андрал.
+ gramm: Adv
+ paradigm: ZERO
+ gloss: from_inside
+ trans_ru: изнутри
+ trans_en: from inside
+
+-lexeme
+ lex: коробка
+ stem: коробк.
+ gramm: N
+ paradigm: N13
+ gloss: box
+ trans_ru: коробка
+ trans_en: box
+
+-lexeme
+ lex: лагерё
+ stem: лагер.
+ gramm: N
+ paradigm: N3
+ gloss: camp
+ trans_ru: лагерь
+ trans_en: camp
+
+-lexeme
+ lex: Остапо
+ stem: остап.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Ostap
+ trans_ru: Остап
+ trans_en: Ostap
+
+-lexeme
+ lex: Пафнутьичё
+ stem: пафнутьич.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Pafnutyich
+ trans_ru: Пафнутьич
+ trans_en: Pafnutyich
+
+-lexeme
+ lex: продукцыя
+ stem: продукцы.
+ gramm: N
+ paradigm: N13
+ gloss: production
+ trans_ru: продукция
+ trans_en: production
+
+-lexeme
+ lex: сдельшшина
+ stem: сдельшшин.
+ gramm: N
+ paradigm: N13
+ gloss: piecework
+ trans_ru: сдельщина
+ trans_en: piecework
+
+-lexeme
+ lex: сутки
+ stem: сутк.
+ gramm: N
+ paradigm: N13
+ gloss: day
+ trans_ru: сутки
+ trans_en: day (24 h)
+
+-lexeme
+ lex: активность
+ stem: активность.//активност.
+ gramm: N
+ paradigm: N14
+ gloss: activity
+ trans_ru: активность
+ trans_en: activity
+
+-lexeme
+ lex: Гаврошо
+ stem: гаврош.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Gavroche
+ trans_ru: Гаврош
+ trans_en: Gavroche
+
+-lexeme
+ lex: карауло
+ stem: караул.
+ gramm: N
+ paradigm: N3
+ gloss: guard
+ trans_ru: караул
+ trans_en: guard
+
+-lexeme
+ lex: Кирька
+ stem: кирьк.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Kirka
+ trans_ru: Кирька
+ trans_en: Kirka
+
+-lexeme
+ lex: лампа
+ stem: ламп.
+ gramm: N
+ paradigm: N13
+ gloss: lamp
+ trans_ru: лампа
+ trans_en: lamp
+
+-lexeme
+ lex: млн
+ stem: млн.
+ gramm: NUM,abbr
+ paradigm: ZERO
+ gloss: million
+ trans_ru: млн
+ trans_en: million
+
+-lexeme
+ lex: обычно
+ stem: обычн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: usual
+ trans_ru: обычный
+ trans_en: usual
+
+-lexeme
+ lex: плошшядка
+ stem: плошшядк.
+ gramm: N
+ paradigm: N13
+ gloss: ground
+ trans_ru: площадка
+ trans_en: ground, platform
+
+-lexeme
+ lex: погосто
+ stem: погост.
+ gramm: N
+ paradigm: N3
+ gloss: churchyard
+ trans_ru: погост
+ trans_en: churchyard
+
+-lexeme
+ lex: помешшениё
+ stem: помешшени.
+ gramm: N
+ paradigm: N3
+ gloss: premises
+ trans_ru: помещение
+ trans_en: premises
+
+-lexeme
+ lex: случно
+ stem: случн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: breeding
+ trans_ru: случной
+ trans_en: breeding
+
+-lexeme
+ lex: уклоно
+ stem: уклон.
+ gramm: N
+ paradigm: N3
+ gloss: deviation
+ trans_ru: уклон
+ trans_en: deviation
+
+-lexeme
+ lex: Азия
+ stem: ази.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Asia
+ trans_ru: Азия
+ trans_en: Asia
+
+-lexeme
+ lex: азото
+ stem: азот.
+ gramm: N
+ paradigm: N3
+ gloss: nitrogen
+ trans_ru: азот
+ trans_en: nitrogen
+
+-lexeme
+ lex: Варя
+ stem: вар.
+ gramm: N,PN
+ paradigm: N13
+ gloss: Varya
+ trans_ru: Варя
+ trans_en: Varya
+
+-lexeme
+ lex: выступо
+ stem: выступ.
+ gramm: N
+ paradigm: N3
+ gloss: projection
+ trans_ru: выступ
+ trans_en: projection
+
+-lexeme
+ lex: коль
+ stem: коль.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: if
+ trans_ru: коль
+ trans_en: if
+
+-lexeme
+ lex: Миклуха
+ stem: миклух.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Miklukha
+ trans_ru: Миклуха
+ trans_en: Miklukha
+
+-lexeme
+ lex: отвэто
+ stem: отвэт.
+ gramm: N
+ paradigm: N3
+ gloss: answer
+ trans_ru: ответ
+ trans_en: answer
+
+-lexeme
+ lex: поручико
+ stem: поручик.
+ gramm: N
+ paradigm: N3
+ gloss: lieutenant
+ trans_ru: поручик
+ trans_en: lieutenant
+
+-lexeme
+ lex: Семёно
+ stem: семён.//семен.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Semyon
+ trans_ru: Семён
+ trans_en: Semyon
+
+-lexeme
+ lex: тайга
+ stem: тайг.
+ gramm: N
+ paradigm: N13
+ gloss: taiga
+ trans_ru: тайга
+ trans_en: taiga
+
+-lexeme
+ lex: температура
+ stem: температур.
+ gramm: N
+ paradigm: N13
+ gloss: temperature
+ trans_ru: температура
+ trans_en: temperature
+
+-lexeme
+ lex: управлениё
+ stem: управлени.
+ gramm: N
+ paradigm: N3
+ gloss: administration
+ trans_ru: управление
+ trans_en: administration
+
+-lexeme
+ lex: ядро
+ stem: ядр.
+ gramm: N
+ paradigm: N3
+ gloss: kernel
+ trans_ru: ядро
+ trans_en: kernel
+
+-lexeme
+ lex: Африка
+ stem: африк.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Africa
+ trans_ru: Африка
+ trans_en: Africa
+
+-lexeme
+ lex: белогорско
+ stem: белогорск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Belogorsk
+ trans_ru: белогорский
+ trans_en: Belogorsk
+
+-lexeme
+ lex: Варька
+ stem: варьк.
+ gramm: N,PN
+ paradigm: N13
+ gloss: Varka
+ trans_ru: Варька
+ trans_en: Varka
+
+-lexeme
+ lex: грибо
+ stem: гриб.
+ gramm: N
+ paradigm: N3
+ gloss: mushroom
+ trans_ru: гриб
+ trans_en: mushroom
+
+-lexeme
+ lex: дисцыплина
+ stem: дисцыплин.
+ gramm: N
+ paradigm: N13
+ gloss: discipline
+ trans_ru: дисциплина
+ trans_en: discipline
+
+-lexeme
+ lex: Ермако
+ stem: ермак.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Yermak
+ trans_ru: Ермак
+ trans_en: Yermak
+
+-lexeme
+ lex: Иваненко
+ stem: иваненко.
+ gramm: N,PN
+ paradigm: ZERO
+ gloss: Ivanenko
+ trans_ru: Иваненко
+ trans_en: Ivanenko
+
+-lexeme
+ lex: Игнатьич
+ stem: игнатьич.
+ gramm: N,PN
+ paradigm: ZERO
+ gloss: Ignatyich
+ trans_ru: Игнатьич
+ trans_en: Ignatyich
+
+-lexeme
+ lex: иль
+ stem: иль.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: or
+ trans_ru: иль
+ trans_en: or
+
+-lexeme
+ lex: лига
+ stem: лиг.
+ gramm: N
+ paradigm: N13
+ gloss: league
+ trans_ru: лига
+ trans_en: league
+
+-lexeme
+ lex: Мильтоно
+ stem: мильтон.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Milton
+ trans_ru: Мильтон
+ trans_en: Milton
+
+-lexeme
+ lex: оркестро
+ stem: оркестр.
+ gramm: N
+ paradigm: N3
+ gloss: orchestra
+ trans_ru: оркестр
+ trans_en: orchestra
+
+-lexeme
+ lex: отделениё
+ stem: отделени.
+ gramm: N
+ paradigm: N3
+ gloss: department
+ trans_ru: отделение
+ trans_en: department
+
+-lexeme
+ lex: отпоро
+ stem: отпор.
+ gramm: N
+ paradigm: N3
+ gloss: rebuff
+ trans_ru: отпор
+ trans_en: rebuff
+
+-lexeme
+ lex: палуба
+ stem: палуб.
+ gramm: N
+ paradigm: N13
+ gloss: deck
+ trans_ru: палуба
+ trans_en: deck
+
+-lexeme
+ lex: промысло
+ stem: промысл.
+ gramm: N
+ paradigm: N3
+ gloss: trade
+ trans_ru: промысел
+ trans_en: trade
+
+-lexeme
+ lex: разница
+ stem: разниц.
+ gramm: N
+ paradigm: N13
+ gloss: difference
+ trans_ru: разница
+ trans_en: difference
+
+-lexeme
+ lex: решотка
+ stem: решотк.
+ gramm: N
+ paradigm: N13
+ gloss: grating
+ trans_ru: решётка
+ trans_en: grating
+
+-lexeme
+ lex: свежо
+ stem: свеж.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: fresh
+ trans_ru: свежий
+ trans_en: fresh
+
+-lexeme
+ lex: спокойно
+ stem: спокойн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: calm
+ trans_ru: спокойный
+ trans_en: calm
+
+-lexeme
+ lex: Степано
+ stem: степан.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Stepan
+ trans_ru: Степан
+ trans_en: Stepan
+
+-lexeme
+ lex: танго
+ stem: танг.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: pity
+ trans_ru: жаль
+ trans_en: pity
+
+-lexeme
+ lex: чем
+ stem: чем.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: than
+ trans_ru: чем
+ trans_en: than
+
+-lexeme
+ lex: шахта
+ stem: шахт.
+ gramm: N
+ paradigm: N13
+ gloss: mine
+ trans_ru: шахта
+ trans_en: mine
+
+-lexeme
+ lex: атмосфера
+ stem: атмосфер.
+ gramm: N
+ paradigm: N13
+ gloss: atmosphere
+ trans_ru: атмосфера
+ trans_en: atmosphere
+
+-lexeme
+ lex: гвардия
+ stem: гварди.
+ gramm: N
+ paradigm: N13
+ gloss: guard
+ trans_ru: гвардия
+ trans_en: guard
+
+-lexeme
+ lex: Илья
+ stem: иль.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Ilya
+ trans_ru: Илья
+ trans_en: Ilya
+
+-lexeme
+ lex: индустриализацыя
+ stem: индустриализацы.
+ gramm: N
+ paradigm: N13
+ gloss: industrialisation
+ trans_ru: индустриализация
+ trans_en: industrialisation
+
+-lexeme
+ lex: Калинино
+ stem: калинин.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Kalinin
+ trans_ru: Калинин
+ trans_en: Kalinin
+
+-lexeme
+ lex: комета
+ stem: комет.
+ gramm: N
+ paradigm: N13
+ gloss: comet
+ trans_ru: комета
+ trans_en: comet
+
+-lexeme
+ lex: кормушка
+ stem: кормушк.
+ gramm: N
+ paradigm: N13
+ gloss: feeder
+ trans_ru: кормушка
+ trans_en: feeder
+
+-lexeme
+ lex: ликвидацыя
+ stem: ликвидацы.
+ gramm: N
+ paradigm: N13
+ gloss: liquidation
+ trans_ru: ликвидация
+ trans_en: liquidation
+
+-lexeme
+ lex: мореплавателё
+ stem: мореплавател.
+ gramm: N
+ paradigm: N3
+ gloss: navigator
+ trans_ru: мореплаватель
+ trans_en: navigator
+
+-lexeme
+ lex: морско
+ stem: морск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: sea
+ trans_ru: морской
+ trans_en: sea
+
+-lexeme
+ lex: нары
+ stem: нар.
+ gramm: N
+ paradigm: N13
+ gloss: plank_bed
+ trans_ru: нары
+ trans_en: plank bed
+
+-lexeme
+ lex: потолко
+ stem: потолк.
+ gramm: N
+ paradigm: N3
+ gloss: ceiling
+ trans_ru: потолок
+ trans_en: ceiling
+
+-lexeme
+ lex: Ружа
+ stem: руж.
+ gramm: N,PN
+ paradigm: N13
+ gloss: Ruzha
+ trans_ru: Ружа
+ trans_en: Ruzha
+
+-lexeme
+ lex: сияниё
+ stem: сияни.
+ gramm: N
+ paradigm: N3
+ gloss: radiance
+ trans_ru: сияние
+ trans_en: radiance
+
+-lexeme
+ lex: сознаниё
+ stem: сознани.
+ gramm: N
+ paradigm: N3
+ gloss: consciousness
+ trans_ru: сознание
+ trans_en: consciousness
+
+-lexeme
+ lex: стройка
+ stem: стройк.
+ gramm: N
+ paradigm: N13
+ gloss: construction
+ trans_ru: стройка
+ trans_en: construction
+
+-lexeme
+ lex: углеродо
+ stem: углерод.
+ gramm: N
+ paradigm: N3
+ gloss: carbon
+ trans_ru: углерод
+ trans_en: carbon
+
+-lexeme
+ lex: швагро
+ stem: швагр.
+ gramm: N
+ paradigm: N3
+ gloss: brother_in_law
+ trans_ru: шурин
+ trans_en: brother-in-law
+
+-lexeme
+ lex: ажно
+ stem: ажно.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: even
+ trans_ru: ажно
+ trans_en: even
+
+-lexeme
+ lex: библиотека
+ stem: библиотек.
+ gramm: N
+ paradigm: N13
+ gloss: library
+ trans_ru: библиотека
+ trans_en: library
+
+-lexeme
+ lex: бочка
+ stem: бочк.
+ gramm: N
+ paradigm: N13
+ gloss: barrel
+ trans_ru: бочка
+ trans_en: barrel
+
+-lexeme
+ lex: бульваро
+ stem: бульвар.
+ gramm: N
+ paradigm: N3
+ gloss: boulevard
+ trans_ru: бульвар
+ trans_en: boulevard
+
+-lexeme
+ lex: Ванька
+ stem: ваньк.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Vanka
+ trans_ru: Ванька
+ trans_en: Vanka
+
+-lexeme
+ lex: горизонто
+ stem: горизонт.
+ gramm: N
+ paradigm: N3
+ gloss: horizon
+ trans_ru: горизонт
+ trans_en: horizon
+
+-lexeme
+ lex: календарё
+ stem: календар.
+ gramm: N
+ paradigm: N3
+ gloss: calendar
+ trans_ru: календарь
+ trans_en: calendar
+
+-lexeme
+ lex: капитано
+ stem: капитан.
+ gramm: N
+ paradigm: N3
+ gloss: captain
+ trans_ru: капитан
+ trans_en: captain
+
+-lexeme
+ lex: когда
+ stem: когда.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: when
+ trans_ru: когда
+ trans_en: when
+
+-lexeme
+ lex: компания
+ stem: компани.
+ gramm: N
+ paradigm: N13
+ gloss: company
+ trans_ru: компания
+ trans_en: company
+
+-lexeme
+ lex: Михаило
+ stem: михаил.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Mikhail
+ trans_ru: Михаил
+ trans_en: Mikhail
+
+-lexeme
+ lex: Попово
+ stem: попов.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Popov
+ trans_ru: Попов
+ trans_en: Popov
+
+-lexeme
+ lex: Пресня
+ stem: пресн.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Presnya
+ trans_ru: Пресня
+ trans_en: Presnya
+
+-lexeme
+ lex: протуберанцо
+ stem: протуберанц.
+ gramm: N
+ paradigm: N3
+ gloss: prominence
+ trans_ru: протуберанец
+ trans_en: solar prominence
+
+-lexeme
+ lex: римско
+ stem: римск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Roman
+ trans_ru: римский
+ trans_en: Roman
+
+-lexeme
+ lex: стэкло
+ stem: стэкл.
+ gramm: N
+ paradigm: N3
+ gloss: glass
+ trans_ru: стекло
+ trans_en: glass
+
+-lexeme
+ lex: художнико
+ stem: художник.
+ gramm: N
+ paradigm: N3
+ gloss: artist
+ trans_ru: художник
+ trans_en: artist
+
+-lexeme
+ lex: цылиндро
+ stem: цылиндр.
+ gramm: N
+ paradigm: N3
+ gloss: cylinder
+ trans_ru: цилиндр
+ trans_en: cylinder
+
+-lexeme
+ lex: Ваничка
+ stem: ваничк.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Vanichka
+ trans_ru: Ваничка
+ trans_en: Vanichka
+
+-lexeme
+ lex: Захарычё
+ stem: захарыч.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Zakharych
+ trans_ru: Захарычё
+ trans_en: Zakharych
+
+-lexeme
+ lex: инеё
+ stem: ине.
+ gramm: N
+ paradigm: N3
+ gloss: hoarfrost
+ trans_ru: иней
+ trans_en: hoarfrost
+
+-lexeme
+ lex: Кондрато
+ stem: кондрат.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Kondrat
+ trans_ru: Кондрато
+ trans_en: Kondrat
+
+-lexeme
+ lex: кузница
+ stem: кузниц.
+ gramm: N
+ paradigm: N13
+ gloss: smithy
+ trans_ru: кузница
+ trans_en: smithy
+
+-lexeme
+ lex: минерально
+ stem: минеральн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: mineral
+ trans_ru: минеральный
+ trans_en: mineral
+
+-lexeme
+ lex: орло
+ stem: орл.
+ gramm: N
+ paradigm: N3
+ gloss: eagle
+ trans_ru: орёл
+ trans_en: eagle
+
+-lexeme
+ lex: патроно
+ stem: патрон.
+ gramm: N
+ paradigm: N3
+ gloss: cartridge
+ trans_ru: патрон
+ trans_en: cartridge
+
+-lexeme
+ lex: питательно
+ stem: питательн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: nutritious
+ trans_ru: питательный
+ trans_en: nutritious
+
+-lexeme
+ lex: повязка
+ stem: повязк.
+ gramm: N
+ paradigm: N13
+ gloss: bandage
+ trans_ru: повязка
+ trans_en: bandage
+
+-lexeme
+ lex: покровско
+ stem: покровск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Pokrovsk
+ trans_ru: покровский
+ trans_en: Pokrovsk
+
+-lexeme
+ lex: положениё
+ stem: положени.
+ gramm: N
+ paradigm: N3
+ gloss: situation
+ trans_ru: положение
+ trans_en: situation
+
+-lexeme
+ lex: помимо
+ stem: помимо.
+ gramm: Prep,rus
+ paradigm: ZERO
+ gloss: besides
+ trans_ru: помимо
+ trans_en: besides
+
+-lexeme
+ lex: пропаганда
+ stem: пропаганд.
+ gramm: N
+ paradigm: N13
+ gloss: propaganda
+ trans_ru: пропаганда
+ trans_en: propaganda
+
+-lexeme
+ lex: сектанто
+ stem: сектант.
+ gramm: N
+ paradigm: N3
+ gloss: sectarian
+ trans_ru: сектант
+ trans_en: sectarian
+
+-lexeme
+ lex: теория
+ stem: теори.
+ gramm: N
+ paradigm: N13
+ gloss: theory
+ trans_ru: теория
+ trans_en: theory
+
+-lexeme
+ lex: техникумо
+ stem: техникум.
+ gramm: N
+ paradigm: N3
+ gloss: technical_school
+ trans_ru: техникум
+ trans_en: technical school
+
+-lexeme
+ lex: толокно
+ stem: толокн.
+ gramm: N
+ paradigm: N3
+ gloss: oat_flour
+ trans_ru: толокно
+ trans_en: oat flour
+
+-lexeme
+ lex: уряднико
+ stem: урядник.
+ gramm: N
+ paradigm: N3
+ gloss: constable
+ trans_ru: урядник
+ trans_en: constable
+
+-lexeme
+ lex: устройство
+ stem: устройств.
+ gramm: N
+ paradigm: N3
+ gloss: structure
+ trans_ru: устройство
+ trans_en: structure
+
+-lexeme
+ lex: Франция
+ stem: франци.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: France
+ trans_ru: Франция
+ trans_en: France
+
+-lexeme
+ lex: энергия
+ stem: энерги.
+ gramm: N
+ paradigm: N13
+ gloss: energy
+ trans_ru: энергия
+ trans_en: energy
+
+-lexeme
+ lex: Александро
+ stem: александр.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Aleksandr
+ trans_ru: Александро
+ trans_en: Aleksandr
+
+-lexeme
+ lex: бензино
+ stem: бензин.
+ gramm: N
+ paradigm: N3
+ gloss: petrol
+ trans_ru: бензин
+ trans_en: petrol
+
+-lexeme
+ lex: Виктория
+ stem: виктори.
+ gramm: N,PN
+ paradigm: N13
+ gloss: Viktoria
+ trans_ru: Виктория
+ trans_en: Viktoria
+
+-lexeme
+ lex: влияниё
+ stem: влияни.
+ gramm: N
+ paradigm: N3
+ gloss: influence
+ trans_ru: влияние
+ trans_en: influence
+
+-lexeme
+ lex: волость
+ stem: волость.//волост.
+ gramm: N
+ paradigm: N14
+ gloss: volost
+ trans_ru: волость
+ trans_en: volost (district)
+
+-lexeme
+ lex: воспитаниё
+ stem: воспитани.
+ gramm: N
+ paradigm: N3
+ gloss: upbringing
+ trans_ru: воспитание
+ trans_en: upbringing
+
+-lexeme
+ lex: вредо
+ stem: вред.
+ gramm: N
+ paradigm: N3
+ gloss: harm
+ trans_ru: вред
+ trans_en: harm
+
+-lexeme
+ lex: всесоюзно
+ stem: всесоюзн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: all_union
+ trans_ru: всесоюзный
+ trans_en: All-Union
+
+-lexeme
+ lex: дело
+ stem: дел.
+ gramm: N
+ paradigm: N3
+ gloss: affair
+ trans_ru: дело
+ trans_en: affair
+
+-lexeme
+ lex: дружына
+ stem: дружын.
+ gramm: N
+ paradigm: N13
+ gloss: squad
+ trans_ru: дружина
+ trans_en: squad
+
+-lexeme
+ lex: зависимость
+ stem: зависимость.//зависимост.
+ gramm: N
+ paradigm: N14
+ gloss: dependence
+ trans_ru: зависимость
+ trans_en: dependence
+
+-lexeme
+ lex: канава
+ stem: канав.
+ gramm: N
+ paradigm: N13
+ gloss: ditch
+ trans_ru: канава
+ trans_en: ditch
+
+-lexeme
+ lex: картина
+ stem: картин.
+ gramm: N
+ paradigm: N13
+ gloss: picture
+ trans_ru: картина
+ trans_en: picture
+
+-lexeme
+ lex: комендантша
+ stem: комендантш.
+ gramm: N
+ paradigm: N13
+ gloss: commandant's_wife
+ trans_ru: комендантша
+ trans_en: commandant's wife
+
+-lexeme
+ lex: кукуруза
+ stem: кукуруз.
+ gramm: N
+ paradigm: N13
+ gloss: maize
+ trans_ru: кукуруза
+ trans_en: maize
+
+-lexeme
+ lex: Леонтиё
+ stem: леонти.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Leonty
+ trans_ru: Леонтиё
+ trans_en: Leonty
+
+-lexeme
+ lex: милицыя
+ stem: милицы.
+ gramm: N
+ paradigm: N13
+ gloss: police
+ trans_ru: милиция
+ trans_en: police
+
+-lexeme
+ lex: мундиро
+ stem: мундир.
+ gramm: N
+ paradigm: N3
+ gloss: uniform
+ trans_ru: мундир
+ trans_en: uniform
+
+-lexeme
+ lex: носилки
+ stem: носилк.
+ gramm: N
+ paradigm: N13
+ gloss: stretcher
+ trans_ru: носилки
+ trans_en: stretcher
+
+-lexeme
+ lex: оборудованиё
+ stem: оборудовани.
+ gramm: N
+ paradigm: N3
+ gloss: equipment
+ trans_ru: оборудование
+ trans_en: equipment
+
+-lexeme
+ lex: организмо
+ stem: организм.
+ gramm: N
+ paradigm: N3
+ gloss: organism
+ trans_ru: организм
+ trans_en: organism
+
+-lexeme
+ lex: ответственность
+ stem: ответственность.//ответственност.
+ gramm: N
+ paradigm: N14
+ gloss: responsibility
+ trans_ru: ответственность
+ trans_en: responsibility
+
+-lexeme
+ lex: племё
+ stem: плем.
+ gramm: N
+ paradigm: N3
+ gloss: tribe
+ trans_ru: племя
+ trans_en: tribe
+
+-lexeme
+ lex: пожаро
+ stem: пожар.
+ gramm: N
+ paradigm: N3
+ gloss: fire
+ trans_ru: пожар
+ trans_en: fire
+
+-lexeme
+ lex: прокламацыя
+ stem: прокламацы.
+ gramm: N
+ paradigm: N13
+ gloss: leaflet
+ trans_ru: прокламация
+ trans_en: leaflet
+
+-lexeme
+ lex: резолюция
+ stem: резолюци.
+ gramm: N
+ paradigm: N13
+ gloss: resolution
+ trans_ru: резолюция
+ trans_en: resolution
+
+-lexeme
+ lex: решениё
+ stem: решени.
+ gramm: N
+ paradigm: N3
+ gloss: decision
+ trans_ru: решение
+ trans_en: decision
+
+-lexeme
+ lex: Румыния
+ stem: румыни.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Romania
+ trans_ru: Румыния
+ trans_en: Romania
+
+-lexeme
+ lex: тьфу
+ stem: тьфу.
+ gramm: INTJ
+ paradigm: ZERO
+ gloss: pah
+ trans_ru: тьфу
+ trans_en: pah
+
+-lexeme
+ lex: удоё
+ stem: удо.
+ gramm: N
+ paradigm: N3
+ gloss: milk_yield
+ trans_ru: удой
+ trans_en: milk yield
+
+-lexeme
+ lex: хотя
+ stem: хотя.
+ gramm: Conj,rus
+ paradigm: ZERO
+ gloss: although
+ trans_ru: хотя
+ trans_en: although
+
+-lexeme
+ lex: эпизодо
+ stem: эпизод.
+ gramm: N
+ paradigm: N3
+ gloss: episode
+ trans_ru: эпизод
+ trans_en: episode
+
+-lexeme
+ lex: Васильево
+ stem: васильев.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Vasilyev
+ trans_ru: Васильево
+ trans_en: Vasilyev
+
+-lexeme
+ lex: войско
+ stem: войск.
+ gramm: N
+ paradigm: N3
+ gloss: army
+ trans_ru: войско
+ trans_en: army
+
+-lexeme
+ lex: вооруженно
+ stem: вооруженн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: armed
+ trans_ru: вооружённый
+ trans_en: armed
+
+-lexeme
+ lex: генерально
+ stem: генеральн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: general
+ trans_ru: генеральный
+ trans_en: general
+
+-lexeme
+ lex: добридень
+ stem: добридень.
+ gramm: INTJ
+ paradigm: ZERO
+ gloss: good_day
+ trans_ru: добрый день
+ trans_en: good day
+
+-lexeme
+ lex: испанско
+ stem: испанск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Spanish
+ trans_ru: испанский
+ trans_en: Spanish
+
+-lexeme
+ lex: капкано
+ stem: капкан.
+ gramm: N
+ paradigm: N3
+ gloss: trap
+ trans_ru: капкан
+ trans_en: trap
+
+-lexeme
+ lex: Коминтерно
+ stem: коминтерн.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Comintern
+ trans_ru: Коминтерно
+ trans_en: Comintern
+
+-lexeme
+ lex: нагрузка
+ stem: нагрузк.
+ gramm: N
+ paradigm: N13
+ gloss: workload
+ trans_ru: нагрузка
+ trans_en: workload
+
+-lexeme
+ lex: оппозиция
+ stem: оппозици.
+ gramm: N
+ paradigm: N13
+ gloss: opposition
+ trans_ru: оппозиция
+ trans_en: opposition
+
+-lexeme
+ lex: организацыонно
+ stem: организацыонн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: organisational
+ trans_ru: организационный
+ trans_en: organisational
+
+-lexeme
+ lex: орудиё
+ stem: оруди.
+ gramm: N
+ paradigm: N3
+ gloss: tool
+ trans_ru: орудие
+ trans_en: tool
+
+-lexeme
+ lex: оседло
+ stem: оседл.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: settled
+ trans_ru: оседлый
+ trans_en: settled
+
+-lexeme
+ lex: охотнико
+ stem: охотник.
+ gramm: N
+ paradigm: N3
+ gloss: hunter
+ trans_ru: охотник
+ trans_en: hunter
+
+-lexeme
+ lex: положэниё
+ stem: положэни.
+ gramm: N
+ paradigm: N3
+ gloss: situation
+ trans_ru: положение
+ trans_en: situation
+
+-lexeme
+ lex: прессо
+ stem: пресс.
+ gramm: N
+ paradigm: N3
+ gloss: press
+ trans_ru: пресс
+ trans_en: press
+
+-lexeme
+ lex: приборо
+ stem: прибор.
+ gramm: N
+ paradigm: N3
+ gloss: device
+ trans_ru: прибор
+ trans_en: device
+
+-lexeme
+ lex: протоколо
+ stem: протокол.
+ gramm: N
+ paradigm: N3
+ gloss: minutes
+ trans_ru: протокол
+ trans_en: minutes
+
+-lexeme
+ lex: псковско
+ stem: псковск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Pskov
+ trans_ru: псковский
+ trans_en: Pskov
+
+-lexeme
+ lex: сдельно
+ stem: сдельн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: piecework
+ trans_ru: сдельный
+ trans_en: piecework
+
+-lexeme
+ lex: симбирско
+ stem: симбирск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Simbirsk
+ trans_ru: симбирский
+ trans_en: Simbirsk
+
+-lexeme
+ lex: слядо
+ stem: сляд.
+ gramm: N
+ paradigm: N3
+ gloss: trace
+ trans_ru: след
+ trans_en: trace
+
+-lexeme
+ lex: степь
+ stem: степь.//степ.
+ gramm: N
+ paradigm: N14
+ gloss: steppe
+ trans_ru: степь
+ trans_en: steppe
+
+-lexeme
+ lex: фонарё
+ stem: фонар.
+ gramm: N
+ paradigm: N3
+ gloss: lantern
+ trans_ru: фонарь
+ trans_en: lantern
+
+-lexeme
+ lex: чюгуно
+ stem: чюгун.
+ gramm: N
+ paradigm: N3
+ gloss: cast_iron
+ trans_ru: чугун
+ trans_en: cast iron
+
+-lexeme
+ lex: шшель
+ stem: шшель.//шшел.
+ gramm: N
+ paradigm: N14
+ gloss: crack
+ trans_ru: щель
+ trans_en: crack
+
+-lexeme
+ lex: Андреевичё
+ stem: андреевич.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Andreevich
+ trans_ru: Андреевичё
+ trans_en: Andreevich
+
+-lexeme
+ lex: будка
+ stem: будк.
+ gramm: N
+ paradigm: N13
+ gloss: booth
+ trans_ru: будка
+ trans_en: booth
+
+-lexeme
+ lex: волна
+ stem: волн.
+ gramm: N
+ paradigm: N13
+ gloss: wave
+ trans_ru: волна
+ trans_en: wave
+
+-lexeme
+ lex: Володя
+ stem: волод.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Volodya
+ trans_ru: Володя
+ trans_en: Volodya
+
+-lexeme
+ lex: всероссийско
+ stem: всероссийск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: All-Russian
+ trans_ru: всероссийский
+ trans_en: All-Russian
+
+-lexeme
+ lex: вэтка
+ stem: вэтк.
+ gramm: N
+ paradigm: N13
+ gloss: branch
+ trans_ru: ветка
+ trans_en: branch
+
+-lexeme
+ lex: Гавриловичё
+ stem: гаврилович.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Gavrilovich
+ trans_ru: Гавриловичё
+ trans_en: Gavrilovich
+
+-lexeme
+ lex: добрыдень
+ stem: добрыдень.
+ gramm: INTJ
+ paradigm: ZERO
+ gloss: good_day
+ trans_ru: добрый день
+ trans_en: good day
+
+-lexeme
+ lex: жыдкость
+ stem: жыдкость.//жыдкост.
+ gramm: N
+ paradigm: N14
+ gloss: liquid
+ trans_ru: жидкость
+ trans_en: liquid
+
+-lexeme
+ lex: застава
+ stem: застав.
+ gramm: N
+ paradigm: N13
+ gloss: outpost
+ trans_ru: застава
+ trans_en: outpost
+
+-lexeme
+ lex: заявлениё
+ stem: заявлени.
+ gramm: N
+ paradigm: N3
+ gloss: statement
+ trans_ru: заявление
+ trans_en: statement
+
+-lexeme
+ lex: имушшество
+ stem: имушшеств.
+ gramm: N
+ paradigm: N3
+ gloss: property
+ trans_ru: имущество
+ trans_en: property
+
+-lexeme
+ lex: испанцо
+ stem: испанц.
+ gramm: N
+ paradigm: N3
+ gloss: Spaniard
+ trans_ru: испанец
+ trans_en: Spaniard
+
+-lexeme
+ lex: Италия
+ stem: итали.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Italy
+ trans_ru: Италия
+ trans_en: Italy
+
+-lexeme
+ lex: квалификацыя
+ stem: квалификацы.
+ gramm: N
+ paradigm: N13
+ gloss: qualification
+ trans_ru: квалификация
+ trans_en: qualification
+
+-lexeme
+ lex: комисия
+ stem: комиси.
+ gramm: N
+ paradigm: N13
+ gloss: commission
+ trans_ru: комиссия
+ trans_en: commission
+
+-lexeme
+ lex: краска
+ stem: краск.
+ gramm: N
+ paradigm: N13
+ gloss: paint
+ trans_ru: краска
+ trans_en: paint
+
+-lexeme
+ lex: яро
+ stem: яр.
+ gramm: N
+ paradigm: N2
+ gloss: egg
+ trans_ru: яйцо
+ trans_en: egg
+
+-lexeme
+ lex: егля
+ stem: егл.
+ gramm: N
+ paradigm: N13
+ gloss: fir_tree
+ trans_ru: ёлка
+ trans_en: fir tree
+
+-lexeme
+ lex: хасимо
+ stem: хасим.
+ gramm: Adj
+ paradigm: Adj1
+ gloss: lost
+ trans_ru: пропащий
+ trans_en: lost
+
+-lexeme
+ lex: Михеичё
+ stem: михеич.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Mikheich
+ trans_ru: Михеичё
+ trans_en: Mikheich
+
+-lexeme
+ lex: организовано
+ stem: организован.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: organised
+ trans_ru: организованный
+ trans_en: organised
+
+-lexeme
+ lex: пусто
+ stem: пуст.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: empty
+ trans_ru: пустой
+ trans_en: empty
+
+-lexeme
+ lex: радиё
+ stem: ради.
+ gramm: N
+ paradigm: N3
+ gloss: radio
+ trans_ru: радио
+ trans_en: radio
+
+-lexeme
+ lex: раньше
+ stem: раньше.
+ gramm: Adv,rus
+ paradigm: ZERO
+ gloss: earlier
+ trans_ru: раньше
+ trans_en: earlier
+
+-lexeme
+ lex: растениё
+ stem: растени.
+ gramm: N
+ paradigm: N3
+ gloss: plant
+ trans_ru: растение
+ trans_en: plant
+
+-lexeme
+ lex: сантиметро
+ stem: сантиметр.
+ gramm: N
+ paradigm: N3
+ gloss: centimetre
+ trans_ru: сантиметр
+ trans_en: centimetre
+
+-lexeme
+ lex: свёкла
+ stem: свёкл.//свекл.
+ gramm: N
+ paradigm: N13
+ gloss: beet
+ trans_ru: свёкла
+ trans_en: beet
+
+-lexeme
+ lex: Севилья
+ stem: севиль.
+ gramm: N,PN,topn
+ paradigm: N13
+ gloss: Seville
+ trans_ru: Севилья
+ trans_en: Seville
+
+-lexeme
+ lex: секунда
+ stem: секунд.
+ gramm: N
+ paradigm: N13
+ gloss: second
+ trans_ru: секунда
+ trans_en: second
+
+-lexeme
+ lex: Сенька
+ stem: сеньк.
+ gramm: N,PN
+ paradigm: N6
+ gloss: Senka
+ trans_ru: Сенька
+ trans_en: Senka
+
+-lexeme
+ lex: Сорочинцы
+ stem: сорочинцы.
+ gramm: N,PN,topn
+ paradigm: ZERO
+ gloss: Sorochintsy
+ trans_ru: Сорочинцы
+ trans_en: Sorochintsy
+
+-lexeme
+ lex: точка
+ stem: точк.
+ gramm: N
+ paradigm: N13
+ gloss: point
+ trans_ru: точка
+ trans_en: point
+
+-lexeme
+ lex: удобрениё
+ stem: удобрени.
+ gramm: N
+ paradigm: N3
+ gloss: fertiliser
+ trans_ru: удобрение
+ trans_en: fertiliser
+
+-lexeme
+ lex: шайка
+ stem: шайк.
+ gramm: N
+ paradigm: N13
+ gloss: gang
+ trans_ru: шайка
+ trans_en: gang
+
+-lexeme
+ lex: экономика
+ stem: экономик.
+ gramm: N
+ paradigm: N13
+ gloss: economy
+ trans_ru: экономика
+ trans_en: economy
+
+-lexeme
+ lex: спектаклё
+ stem: спектакл.
+ gramm: N
+ paradigm: N3
+ gloss: performance
+ trans_ru: спектакль
+ trans_en: performance
+
+-lexeme
+ lex: ячменё
+ stem: ячмен.
+ gramm: N
+ paradigm: N3
+ gloss: barley
+ trans_ru: ячмень
+ trans_en: barley
+
+-lexeme
+ lex: анализо
+ stem: анализ.
+ gramm: N
+ paradigm: N3
+ gloss: analysis
+ trans_ru: анализ
+ trans_en: analysis
+
+-lexeme
+ lex: владениё
+ stem: владени.
+ gramm: N
+ paradigm: N3
+ gloss: possession
+ trans_ru: владение
+ trans_en: possession
+
+-lexeme
+ lex: волостно
+ stem: волостн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: volost
+ trans_ru: волостной
+ trans_en: volost
+
+-lexeme
+ lex: выходо
+ stem: выход.
+ gramm: N
+ paradigm: N3
+ gloss: exit
+ trans_ru: выход
+ trans_en: exit
+
+-lexeme
+ lex: инструкцыя
+ stem: инструкцы.
+ gramm: N
+ paradigm: N13
+ gloss: instruction
+ trans_ru: инструкция
+ trans_en: instruction
+
+-lexeme
+ lex: Интэрнацыонало
+ stem: интэрнацыонал.
+ gramm: N
+ paradigm: N3
+ gloss: International
+ trans_ru: интернационал
+ trans_en: International
+
+-lexeme
+ lex: искра
+ stem: искр.
+ gramm: N
+ paradigm: N13
+ gloss: spark
+ trans_ru: искра
+ trans_en: spark
+
+-lexeme
+ lex: исполнительно
+ stem: исполнительн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: executive
+ trans_ru: исполнительный
+ trans_en: executive
+
+-lexeme
+ lex: португальцо
+ stem: португальц.
+ gramm: N
+ paradigm: N3
+ gloss: Portuguese
+ trans_ru: португалец
+ trans_en: Portuguese
+
+-lexeme
+ lex: поршнё
+ stem: поршн.
+ gramm: N
+ paradigm: N3
+ gloss: piston
+ trans_ru: поршень
+ trans_en: piston
+
+-lexeme
+ lex: почта
+ stem: почт.
+ gramm: N
+ paradigm: N13
+ gloss: post
+ trans_ru: почта
+ trans_en: post
+
+-lexeme
+ lex: предмето
+ stem: предмет.
+ gramm: N
+ paradigm: N3
+ gloss: object
+ trans_ru: предмет
+ trans_en: object
+
+-lexeme
+ lex: противогазо
+ stem: противогаз.
+ gramm: N
+ paradigm: N3
+ gloss: gas_mask
+ trans_ru: противогаз
+ trans_en: gas mask
+
+-lexeme
+ lex: проходо
+ stem: проход.
+ gramm: N
+ paradigm: N3
+ gloss: passage
+ trans_ru: проход
+ trans_en: passage
+
+-lexeme
+ lex: радио
+ stem: радио.
+ gramm: N
+ paradigm: ZERO
+ gloss: radio
+ trans_ru: радио
+ trans_en: radio
+
+-lexeme
+ lex: рулё
+ stem: рул.
+ gramm: N
+ paradigm: N3
+ gloss: rudder
+ trans_ru: руль
+ trans_en: rudder
+
+-lexeme
+ lex: Рязань
+ stem: рязань.//рязан.
+ gramm: N,PN,topn
+ paradigm: N14
+ gloss: Ryazan
+ trans_ru: Рязань
+ trans_en: Ryazan
+
+-lexeme
+ lex: совешшаниё
+ stem: совешшани.
+ gramm: N
+ paradigm: N3
+ gloss: meeting
+ trans_ru: совещание
+ trans_en: meeting
+
+-lexeme
+ lex: содержаниё
+ stem: содержани.
+ gramm: N
+ paradigm: N3
+ gloss: content
+ trans_ru: содержание
+ trans_en: content
+
+-lexeme
+ lex: сознательность
+ stem: сознательность.//сознательност.
+ gramm: N
+ paradigm: N14
+ gloss: consciousness
+ trans_ru: сознательность
+ trans_en: consciousness
+
+-lexeme
+ lex: соколо
+ stem: сокол.
+ gramm: N
+ paradigm: N3
+ gloss: falcon
+ trans_ru: сокол
+ trans_en: falcon
+
+-lexeme
+ lex: сталь
+ stem: сталь.//стал.
+ gramm: N
+ paradigm: N14
+ gloss: steel
+ trans_ru: сталь
+ trans_en: steel
+
+-lexeme
+ lex: цэль
+ stem: цэль.//цэл.
+ gramm: N
+ paradigm: N14
+ gloss: aim
+ trans_ru: цель
+ trans_en: aim
+
+-lexeme
+ lex: чистка
+ stem: чистк.
+ gramm: N
+ paradigm: N13
+ gloss: purge
+ trans_ru: чистка
+ trans_en: purge
+
+-lexeme
+ lex: чястно
+ stem: чястн.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: private
+ trans_ru: частный
+ trans_en: private
+
+-lexeme
+ lex: шоферо
+ stem: шофер.//шофёр.
+ gramm: N
+ paradigm: N3
+ gloss: driver
+ trans_ru: шофёр
+ trans_en: driver
+
+-lexeme
+ lex: шынель
+ stem: шынель.//шынел.
+ gramm: N
+ paradigm: N14
+ gloss: greatcoat
+ trans_ru: шинель
+ trans_en: greatcoat
+
+-lexeme
+ lex: Аллахо
+ stem: аллах.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Allah
+ trans_ru: Аллахо
+ trans_en: Allah
+
+-lexeme
+ lex: Архипо
+ stem: архип.
+ gramm: N,PN
+ paradigm: N3
+ gloss: Arkhip
+ trans_ru: Архипо
+ trans_en: Arkhip
+
+-lexeme
+ lex: астрономия
+ stem: астрономи.
+ gramm: N
+ paradigm: N13
+ gloss: astronomy
+ trans_ru: астрономия
+ trans_en: astronomy
+
+-lexeme
+ lex: двигателё
+ stem: двигател.
+ gramm: N
+ paradigm: N3
+ gloss: engine
+ trans_ru: двигатель
+ trans_en: engine
+
+-lexeme
+ lex: книжка
+ stem: книжк.
+ gramm: N
+ paradigm: N13
+ gloss: booklet
+ trans_ru: книжка
+ trans_en: booklet
+
+-lexeme
+ lex: комунистическо
+ stem: комунистическ.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: communist
+ trans_ru: коммунистический
+ trans_en: communist
+
+-lexeme
+ lex: рождество
+ stem: рождеств.
+ gramm: N
+ paradigm: N3
+ gloss: Christmas
+ trans_ru: рождество
+ trans_en: Christmas
+
+-lexeme
+ lex: рушнико
+ stem: рушник.
+ gramm: N
+ paradigm: N3
+ gloss: towel
+ trans_ru: рушник
+ trans_en: towel
+
+-lexeme
+ lex: самоваро
+ stem: самовар.
+ gramm: N
+ paradigm: N3
+ gloss: samovar
+ trans_ru: самовар
+ trans_en: samovar
+
+-lexeme
+ lex: спирто
+ stem: спирт.
+ gramm: N
+ paradigm: N3
+ gloss: spirit
+ trans_ru: спирт
+ trans_en: spirit
+
+-lexeme
+ lex: стёкло
+ stem: стёкл.
+ gramm: N
+ paradigm: N3
+ gloss: glass
+ trans_ru: стекло
+ trans_en: glass
+
+-lexeme
+ lex: Харьково
+ stem: харьков.
+ gramm: N,PN,topn
+ paradigm: N3
+ gloss: Kharkov
+ trans_ru: Харьково
+ trans_en: Kharkov
+
+-lexeme
+ lex: челябинско
+ stem: челябинск.
+ gramm: Adj
+ paradigm: Adj2
+ gloss: Chelyabinsk
+ trans_ru: челябинский
+ trans_en: Chelyabinsk
+
+-lexeme
+ lex: чердако
+ stem: чердак.
+ gramm: N
+ paradigm: N3
+ gloss: attic
+ trans_ru: чердак
+ trans_en: attic
+
+-lexeme
+ lex: водородо
+ stem: водород.
+ gramm: N
+ paradigm: N3
+ gloss: hydrogen
+ trans_ru: водород
+ trans_en: hydrogen
+
+-lexeme
+ lex: пхар
+ stem: пхар.
+ gramm: N
+ paradigm: N11
+ gloss: silk
+ trans_ru: шёлк
+ trans_en: silk
+
+-lexeme
+ lex: пэґэнд
+ stem: пэґэнд.
+ gramm: N
+ paradigm: N1
+ gloss: nut
+ trans_ru: орех
+ trans_en: nut
+
+-lexeme
+ lex: брода
+ stem: брод.
+ gramm: N
+ paradigm: N13
+ gloss: beard
+ trans_ru: борода
+ trans_en: beard
+
+-lexeme
+ lex: гэнакэ
+ stem: гэнакэ.
+ gramm: Adv
+ paradigm: ZERO
+ gloss: here_is
+ trans_ru: вот
+ trans_en: here is
+
+-lexeme
+ lex: пхак
+ stem: пхак.
+ gramm: N
+ paradigm: N11
+ gloss: armpit
+ trans_ru: подмышка
+ trans_en: armpit

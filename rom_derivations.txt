@@ -529,7 +529,7 @@
 
 -deriv-type: V-vy
  lex: вы[.]
- stem: вы[.].//ви.[.]
+ stem: вы[.].//ви[.]
  gloss: PREF
  gramm: +pref
 

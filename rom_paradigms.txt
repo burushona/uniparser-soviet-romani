@@ -67,7 +67,7 @@
  -flex: .эс|ас//.ес|ас
   gramm: 2,sg,hab
   gloss: PRS.2SG|HAB
- -flex: .эл|ас.//ел|ас
+ -flex: .эл|ас//.ел|ас
   gramm: 3,sg,hab
   gloss: PRS.3SG|HAB
  -flex: .ас|ас//.яс|ас
@@ -200,7 +200,7 @@
   gloss: IMP.SG
  -flex: .эн//.эн|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -313,7 +313,7 @@
   gloss: IMP.SG
  -flex: .эн//.эн|те//.энь|те//.ен|те//.эн|тэ
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -430,7 +430,7 @@
   gloss: IMP.SG
  -flex: .эн//.эн|те//.ен//.ен|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -543,7 +543,7 @@
   gloss: IMP.SG
  -flex: .эн//.эн|те//.эн|тэ//.энь|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -656,7 +656,7 @@
   gloss: IMP.SG
  -flex: .эн//.эн|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -769,7 +769,7 @@
   gloss: IMP.SG
  -flex: .ан//.ан|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -882,7 +882,7 @@
   gloss: IMP.SG
  -flex: .ян//.ян|те//.ан//.ан|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  -flex: .ындой//.ындуй
   gramm: conv
   gloss: CONV
@@ -957,7 +957,7 @@
  -flex: .ён//.ёна//.он//.она//.ен//.ена
   gramm: 3,pl,prs
   gloss: PRS.3PL
- -flex: .ы|ём//.и|ём//ы|ем
+ -flex: .ы|ём//.и|ём/.ы|ем
   gramm: 1,sg,pst
   gloss: PST|1SG
  -flex: .ы|ян//.и|ян
@@ -998,7 +998,7 @@
   gloss: IMP.SG
  -flex: .ён//.ён|те//.он//.он|те//.ёвэн|те//.ёвэнь|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  -flex: .индой//.ындой
   gramm: conv
   gloss: CONV
@@ -1114,7 +1114,7 @@
   gloss: IMP.SG
  -flex: .он//.он|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -1231,7 +1231,7 @@
   gloss: IMP.SG
  -flex: .ян//.ян|те//.ян|тэ//.янь|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -1292,7 +1292,7 @@
  -flex: .эс//.эса
   gramm: 2,sg,prs
   gloss: PRS.2SG
- -flex: .эл//.эла//ла
+ -flex: .эл//.эла//.ла
   gramm: 3,sg,prs
   gloss: PRS.3SG
  -flex: .ас//.аса
@@ -1345,7 +1345,7 @@
   gloss: IMP.SG
  -flex: .эн//.эн|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -1458,7 +1458,7 @@
   gloss: IMP.SG
  -flex: .ан//.ан|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
@@ -1571,7 +1571,7 @@
   gloss: IMP.SG
  -flex: .ен//.ен|те
   gramm: pl,imp
-  gloss: 2PL//2PL|IMP
+  gloss: 2PL|IMP
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
