@@ -957,7 +957,7 @@
  -flex: .ён//.ёна//.он//.она//.ен//.ена
   gramm: 3,pl,prs
   gloss: PRS.3PL
- -flex: .ы|ём//.и|ём/.ы|ем
+ -flex: .ы|ём//.и|ём//.ы|ем
   gramm: 1,sg,pst
   gloss: PST|1SG
  -flex: .ы|ян//.и|ян
