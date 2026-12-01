@@ -188,3 +188,19 @@
  gramm: cl
  gloss: ART
  regex-wf: ^-?(др|пр|д|п|к|пир|пирдал|пал|жык|жик|тэл|ваш|паш|машкир)[оэ]?$
+
+-clitic
+ lex: вари
+ stem: вари
+ type: pro
+ gramm: cl
+ gloss: INDEF
+ regex-wf: ^(вари-?)?(со|сыр|кон|кас|кай|кар|кат|киц|кан|кол|сав)\S*$
+
+-clitic
+ lex: вари
+ stem: вари-
+ type: pro
+ gramm: cl
+ gloss: INDEF
+ regex-wf: ^(вари-?)?(со|сыр|кон|кас|кай|кар|кат|киц|кан|кол|сав)\S*$

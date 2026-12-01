@@ -91,6 +91,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -127,6 +129,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -198,6 +204,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -234,6 +242,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -305,6 +317,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -345,6 +359,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -416,6 +434,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -452,6 +472,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -523,6 +547,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -559,6 +585,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -630,6 +660,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -666,6 +698,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -737,6 +773,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -773,6 +811,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -847,6 +889,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -883,6 +927,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -957,6 +1005,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -993,6 +1043,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -1064,6 +1118,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -1103,6 +1159,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -1175,6 +1235,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -1212,6 +1274,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -1283,6 +1349,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -1319,6 +1387,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -1390,6 +1462,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -1426,6 +1500,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -1497,6 +1575,8 @@
  paradigm: Preverbs
  deriv-link: N-iben1
  deriv-link: N-iben-th
+ deriv-link: V-ptcp-ime
+ deriv-link: N-ima
  deriv-link: N-iben-th-i
  deriv-link: N-iben2
  deriv-link: N-iben3
@@ -1533,6 +1613,10 @@
  deriv-link: V-ot
  deriv-link: V-piri
  deriv-link: V-po
+ deriv-link: V-pod
+ deriv-link: V-nad
+ deriv-link: V-iz
+ deriv-link: V-vz
  deriv-type: V-pod
  deriv-link: V-pri
  deriv-link: V-pro
@@ -2139,6 +2223,52 @@
  deriv-link: X-es2
  deriv-link: X-atun
 
+-paradigm: N6a
+ -flex: .а//.я
+  gramm: m,dir,sg
+  gloss: DIR.SG
+ -flex: .ас//.яс
+  gramm: m,obl,sg
+  gloss: OBL.SG
+ -flex: .аскир<.>//.аскр<.>//.яскир<.>//.яскр<.>
+  gramm: m,gen,sg
+  gloss: GEN.SG
+  paradigm: Adj1
+ -flex: .аскэ//.яскэ
+  gramm: m,dat,sg
+  gloss: DAT.SG
+ -flex: .аса//.яса
+  gramm: m,sg,ins
+  gloss: INS.SG
+ -flex: .астэ//.ястэ
+  gramm: m,loc,sg
+  gloss: LOC.SG
+ -flex: .астыр//.ястыр
+  gramm: m,abl,sg
+  gloss: ABL.SG
+ -flex: .ы//.и
+  gramm: m,dir,pl
+  gloss: DIR.PL
+ -flex: .эн//.ен
+  gramm: m,obl,pl
+  gloss: OBL.PL
+ -flex: .энгир<.>//.энгр<.>//.енгир<.>//.енгр<.>
+  gramm: m,gen,pl
+  gloss: GEN.PL
+  paradigm: Adj1
+ -flex: .эндыр//.ендыр
+  gramm: m,abl,pl
+  gloss: ABL.PL
+ -flex: .энгэ//.енгэ
+  gramm: m,dat,pl
+  gloss: DAT.PL
+ -flex: .эндэ//.ендэ
+  gramm: m,loc,pl
+  gloss: LOC.PL
+ -flex: .энца//.енца//.энса//.енса
+  gramm: m,ins,pl
+  gloss: INS.PL
+
 -paradigm: N7
  -flex: .о
   gramm: m,dir,sg
@@ -2613,6 +2743,9 @@
  -flex: .ятыр//.ьятыр
   gramm: f,abl,sg
   gloss: ABL.SG
+ -flex: .ялэ//.ьялэ
+  gramm: f,voc,pl
+  gloss: VOC.PL
  -flex: .я//.ья
   gramm: f,dir,pl
   gloss: DIR.PL
@@ -3022,6 +3155,7 @@
  deriv-link: N-or3a
  deriv-link: N-or3b
  deriv-link: X-atun
+ deriv-link: N-ima
  deriv-link: N-iben3
  deriv-link: N-iben4
  deriv-link: N-iben6
@@ -3077,6 +3211,7 @@
  deriv-link: N-or3a
  deriv-link: N-or3b
  deriv-link: X-atun
+ deriv-link: N-ima
  deriv-link: N-iben3
  deriv-link: N-iben4
  deriv-link: N-iben6

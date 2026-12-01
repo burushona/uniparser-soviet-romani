@@ -639,3 +639,17 @@
  gloss: PTCP
  gramm: +ptcp
  paradigm: Adj1
+
+-deriv-type: V-ptcp-ime
+ lex: [.]ымэ
+ stem: [.]ымэ.//[.]имэ.
+ gloss: PTCP
+ gramm: +ptcp,indecl
+ paradigm: ZERO
+
+-deriv-type: N-ima
+ lex: [.]ыма
+ stem: [.]ым.//[.]им.
+ gloss: NMLZ
+ gramm: +nmlz
+ paradigm: N6a
