@@ -1253,7 +1253,7 @@
 <w><ana lex="Пирото" gr="N,m,dir,sg" parts="пирот-о" gloss="Piroto-DIR.SG" trans_en="Piroto" trans_ru="Пирото"></ana>пирото</w>
 <w><ana lex="покаин" gr="V,pref,3,pl,prs" parts="по-ка" gloss="PREF-repent"></ana><ana lex="покаин" gr="V,pref,sg,imp" parts="по-ка" gloss="PREF-repent"></ana>пока</w>
 <w><ana lex="скэд" gr="V,pref,3,sg,pst" parts="с-кэд-ы-я" gloss="PREF-collect-PST-3SG"></ana><ana lex="скэдэл" gr="V,3,sg,pst" parts="скэд-ы-я" gloss="collect-PST-3SG" trans_en="collect" trans_ru="собрать"></ana>скэдыя</w>
-<w><ana lex="то+же" gr="Conj" parts="то=жэ" gloss="so=PART" trans_en="so" trans_ru="то"></ana><ana lex="то+же" gr="cl" parts="то=жэ" gloss="INDEF=PART" trans_en="some" trans_ru="то"></ana><ana lex="тоже" gr="PART" parts="тожэ" gloss="also" trans_en="also" trans_ru="тоже"></ana>тожэ</w>
+<w><ana lex="то+же" gr="Conj,cl" parts="то=жэ" gloss="so=PART" trans_en="so" trans_ru="то"></ana><ana lex="то+же" gr="cl" parts="то=жэ" gloss="INDEF=PART" trans_en="some" trans_ru="то"></ana><ana lex="тоже" gr="PART" parts="тожэ" gloss="also" trans_en="also" trans_ru="тоже"></ana>тожэ</w>
 <w><ana lex="якх" gr="N,f,dir,sg" parts="якх" gloss="eye" trans_en="eye" trans_ru="глаз"></ana>якх</w>
 <w><ana lex="ясвин" gr="N,f,ins,pl" parts="ясв-энца" gloss="tear-INS.PL" trans_en="tear" trans_ru="слеза"></ana>ясвэнца</w>
 <w><ana lex="безлюдско" gr="Adj,dir,sg" parts="безлюдск-о" gloss="Bezlyudskiy-DIR.SG" trans_en="Bezlyudskiy" trans_ru="Безлюдский"></ana>безлюдско</w>
@@ -1854,7 +1854,7 @@
 <w><ana lex="упрал" gr="Adv" parts="упрал" gloss="up" trans_en="up" trans_ru="сверху"></ana>упрал</w>
 <w><ana lex="форитк" gr="N,adj,dir,sg" parts="фор-итк-о" gloss="city-ADJ-DIR.SG"></ana><ana lex="форитко" gr="Adj,dir,sg" parts="форитк-о" gloss="city-DIR.SG" trans_en="city" trans_ru="городской"></ana>форитко</w>
 <w><ana lex="хасёл" gr="V,2,pl,prs" parts="хас-ёна" gloss="get_lost-PRS.2PL" trans_en="get lost" trans_ru="пропадать"></ana><ana lex="хасёл" gr="V,3,pl,prs" parts="хас-ёна" gloss="get_lost-PRS.3PL" trans_en="get lost" trans_ru="пропадать"></ana>хасёна</w>
-<w><ana lex="хал" gr="V,3,sg,pst" parts="ха-я" gloss="eat-PST" trans_en="eat" trans_ru="есть"></ana>хая</w>
+<w><ana lex="хал" gr="V,3,sg,pst" parts="ха-я" gloss="eat-PST.3SG" trans_en="eat" trans_ru="есть"></ana>хая</w>
 <w><ana lex="чюрдэл" gr="V,2,pl,prs" parts="чюрд-эна" gloss="throw-PRS.2PL" trans_en="throw" trans_ru="бросать"></ana><ana lex="чюрдэл" gr="V,3,pl,prs" parts="чюрд-эна" gloss="throw-PRS.3PL" trans_en="throw" trans_ru="бросать"></ana>чюрдэна</w>
 <w><ana lex="чяйёр" gr="N,dim,f,dir,sg" parts="ч-ёр" gloss="girl-DIM"></ana><ana lex="чёр" gr="N,m,dir,sg" parts="чёр" gloss="thief" trans_en="thief" trans_ru="вор"></ana><ana lex="чёрэл" gr="V,3,pl,prs" parts="чёр" gloss="steal" trans_en="steal" trans_ru="красть"></ana><ana lex="чёрэл" gr="V,sg,imp" parts="чёр" gloss="steal" trans_en="steal" trans_ru="красть"></ana>чёр</w>
 <w><ana lex="буржуазно" gr="Adj,dir,sg" parts="буржуазн-о" gloss="bourgeois-DIR.SG" trans_en="bourgeois" trans_ru="буржуазный"></ana>буржуазно</w>
@@ -3104,7 +3104,7 @@
 <w><ana lex="тангинипн" gr="V,nmlz,m,sg,ins" parts="танг-ипн-аса" gloss="pity-NMLZ-INS.SG"></ana><ana lex="тангипн" gr="Adj,nmlz,m,sg,ins" parts="танг-ипн-аса" gloss="pity-NMLZ-INS.SG"></ana><ana lex="тангипэ" gr="N,m,sg,ins" parts="тангипн-аса" gloss="regret-INS.SG" trans_en="regret" trans_ru="сожаление"></ana><ana lex="тангискирипн" gr="V,nmlz,m,sg,ins" parts="танг-ипн-аса" gloss="pity-NMLZ-INS.SG"></ana>тангипнаса</w>
 <w><ana lex="тасавд" gr="V,ptcp,dir,pl" parts="таса-д-э" gloss="crush-PTCP-DIR.PL"></ana><ana lex="тасавд" gr="V,ptcp,obl" parts="таса-д-э" gloss="crush-PTCP-OBL"></ana><ana lex="тасавэл" gr="V,2,pl,pst" parts="таса-д-э" gloss="crush-PST-2PL" trans_en="crush" trans_ru="давить"></ana><ana lex="тасавэл" gr="V,3,pl,pst" parts="таса-д-э" gloss="crush-PST-3PL" trans_en="crush" trans_ru="давить"></ana>тасадэ</w>
 <w><ana lex="темнота" gr="N,f,dir,sg" parts="темнот-а" gloss="darkness-DIR.SG" trans_en="darkness" trans_ru="темнота"></ana><ana lex="темнота" gr="N,f,obl,sg" parts="темнот-а" gloss="darkness-OBL.SG" trans_en="darkness" trans_ru="темнота"></ana>темнота</w>
-<w><ana lex="то+же" gr="Conj" parts="то=же" gloss="so=PART" trans_en="so" trans_ru="то"></ana><ana lex="то+же" gr="cl" parts="то=же" gloss="INDEF=PART" trans_en="some" trans_ru="то"></ana><ana lex="тоже" gr="PART" parts="тоже" gloss="also" trans_en="also" trans_ru="тоже"></ana>тоже</w>
+<w><ana lex="то+же" gr="Conj,cl" parts="то=же" gloss="so=PART" trans_en="so" trans_ru="то"></ana><ana lex="то+же" gr="cl" parts="то=же" gloss="INDEF=PART" trans_en="some" trans_ru="то"></ana><ana lex="тоже" gr="PART" parts="тоже" gloss="also" trans_en="also" trans_ru="тоже"></ana>тоже</w>
 <w><ana lex="тракторно" gr="Adj,dir,pl" parts="тракторн-а" gloss="tractor-DIR.PL" trans_en="tractor" trans_ru="тракторный"></ana>тракторна</w>
 <w><ana lex="транспорто" gr="N,m,dir,sg" parts="транспорт-о" gloss="transport-DIR.SG" trans_en="transport" trans_ru="транспорт"></ana>транспорто</w>
 <w><ana lex="трашавд" gr="V,ptcp,f,obl,sg" parts="траша-д-я" gloss="scare-PTCP-F.OBL.SG"></ana><ana lex="трашавэл" gr="V,3,sg,pst" parts="траша-д-я" gloss="scare-PST-3SG" trans_en="scare" trans_ru="пугать"></ana><ana lex="трашадёл" gr="V,3,sg,pst" parts="трашад-я" gloss="be_scared-PST" trans_en="be scared" trans_ru="пугаться"></ana>трашадя</w>
@@ -3280,7 +3280,7 @@
 <w><ana lex="шмулё" gr="N,m,dir,sg" parts="шмул-ё" gloss="Shmulyo-DIR.SG" trans_en="Shmulyo" trans_ru="Шмулё"></ana>шмулё</w>
 <w><ana lex="шумо" gr="N,m,dir,sg" parts="шум-о" gloss="noise-DIR.SG" trans_en="noise" trans_ru="шум"></ana>шумо</w>
 <w><ana lex="шунд+пэ" gr="V,ptcp,f,obl,sg,self" parts="шун-д-я=пэ" gloss="listen-PTCP-F.OBL.SG=self"></ana><ana lex="шунэл+пэ" gr="V,3,sg,pst,self" parts="шун-д-я=пэ" gloss="listen-PST-3SG=self" trans_en="listen" trans_ru="слушать"></ana>шундяпэ</w>
-<w><ana lex="о+то" gr="Art,cl" parts="э=то" gloss="art=INDEF" trans_en="ART" trans_ru="ART"></ana><ana lex="то+э" gr="Conj" parts="э=то" gloss="ART=so" trans_en="so" trans_ru="то"></ana><ana lex="то+э" gr="cl" parts="э=то" gloss="ART=INDEF" trans_en="some" trans_ru="то"></ana>это</w>
+<w><ana lex="о+то" gr="Art,cl" parts="э=то" gloss="art=INDEF" trans_en="ART" trans_ru="ART"></ana><ana lex="то+э" gr="Conj,cl" parts="э=то" gloss="ART=so" trans_en="so" trans_ru="то"></ana><ana lex="то+э" gr="cl" parts="э=то" gloss="ART=INDEF" trans_en="some" trans_ru="то"></ana>это</w>
 <w><ana lex="о" gr="Art" parts="о" gloss="art" trans_en="ART" trans_ru="ART"></ana>-о</w>
 <w><ana lex="пхув" gr="N,f,dir,sg" parts="пхув" gloss="earth" trans_en="earth" trans_ru="земля"></ana>-пхув</w>
 <w><ana lex="агрономо" gr="N,m,dir,sg" parts="агроном-о" gloss="agronomist-DIR.SG" trans_en="agronomist" trans_ru="агроном"></ana>агрономо</w>
@@ -3676,7 +3676,7 @@
 <w><ana lex="придыкх" gr="V,pref,2,sg,prs" parts="при-дыкх-эс" gloss="PREF-see-PRS.2SG"></ana><ana lex="придыкхэл" gr="V,2,sg,prs" parts="придыкх-эс" gloss="look_after-PRS.2SG" trans_en="look after" trans_ru="присмотреть"></ana>придыкхэс</w>
 <w><ana lex="прид" gr="V,pref,2,pl,prs" parts="при-д-эна" gloss="PREF-give-PRS.2PL"></ana><ana lex="прид" gr="V,pref,3,pl,prs" parts="при-д-эна" gloss="PREF-give-PRS.3PL"></ana><ana lex="придэл" gr="V,2,pl,prs" parts="прид-эна" gloss="add-PRS.2PL" trans_en="add" trans_ru="придать"></ana><ana lex="придэл" gr="V,3,pl,prs" parts="прид-эна" gloss="add-PRS.3PL" trans_en="add" trans_ru="придать"></ana>придэна</w>
 <w><ana lex="припханд" gr="V,pref,2,pl,pst" parts="при-пханд-лэ" gloss="PREF-tie-PST.2PL"></ana><ana lex="припханд" gr="V,pref,3,pl,pst" parts="при-пханд-лэ" gloss="PREF-tie-PST.3PL"></ana><ana lex="припхандл" gr="V,ptcp,dir,pl" parts="припханд-л-э" gloss="tie-PTCP-DIR.PL"></ana><ana lex="припхандл" gr="V,ptcp,obl" parts="припханд-л-э" gloss="tie-PTCP-OBL"></ana><ana lex="припхандэл" gr="V,2,pl,pst" parts="припханд-лэ" gloss="tie-PST.2PL" trans_en="tie" trans_ru="привязать"></ana><ana lex="припхандэл" gr="V,3,pl,pst" parts="припханд-лэ" gloss="tie-PST.3PL" trans_en="tie" trans_ru="привязать"></ana>припхандлэ</w>
-<w><ana lex="приха+пэ" gr="V,pref,3,sg,pst,self" parts="при-ха-я=пэ" gloss="PREF-eat-PST=self"></ana>прихаяпэ</w>
+<w><ana lex="приха+пэ" gr="V,pref,3,sg,pst,self" parts="при-ха-я=пэ" gloss="PREF-eat-PST.3SG=self"></ana>прихаяпэ</w>
 <w><ana lex="приав+пэ" gr="V,pref,3,sg,prs,self" parts="при-яв-эла=пэ" gloss="PREF-come-PRS.3SG=self"></ana><ana lex="приавэл+пэ" gr="V,3,sg,prs,self" parts="прияв-эла=пэ" gloss="arrive-PRS.3SG=self" trans_en="arrive" trans_ru="прийти"></ana>приявэлапэ</w>
 <w><ana lex="пролыджин" gr="V,ptcp,f,dir,sg" parts="пролыдж-ин-ы" gloss="lead-PTCP-F.DIR.SG"></ana>пролыджины</w>
 <w><ana lex="промыслов" gr="N,adj,m,dir,sg" parts="промысл-ов-о" gloss="trade-ADJ-M.DIR.SG"></ana><ana lex="промыслово" gr="Adj,dir,sg" parts="промыслов-о" gloss="commercial-DIR.SG" trans_en="commercial" trans_ru="промысловый"></ana>промыслово</w>
@@ -3846,7 +3846,7 @@
 <w><ana lex="диво" gr="N,m,dat,sg" parts="див-оскэ" gloss="surprise-DAT.SG" trans_en="surprise" trans_ru="удивление"></ana>дивоскэ</w>
 <w><ana lex="домэк" gr="V,pref,1,pl,prs" parts="до-мэк-аса" gloss="PREF-let-PRS.1PL"></ana><ana lex="домэкэл" gr="V,1,pl,prs" parts="домэк-аса" gloss="allow-PRS.1PL" trans_en="allow" trans_ru="допустить"></ana>домэкаса</w>
 <w><ana lex="доноин" gr="V,pref,3,pl,prs" parts="до-но" gloss="PREF-whine"></ana><ana lex="доноин" gr="V,pref,sg,imp" parts="до-но" gloss="PREF-whine"></ana>доно</w>
-<w><ana lex="доха" gr="V,pref,3,sg,pst" parts="до-ха-я" gloss="PREF-eat-PST"></ana><ana lex="дохал" gr="V,3,sg,pst" parts="доха-я" gloss="bother-PST" trans_en="bother" trans_ru="надоесть"></ana>дохая</w>
+<w><ana lex="доха" gr="V,pref,3,sg,pst" parts="до-ха-я" gloss="PREF-eat-PST.3SG"></ana><ana lex="дохал" gr="V,3,sg,pst" parts="доха-я" gloss="bother-PST.3SG" trans_en="bother" trans_ru="надоесть"></ana>дохая</w>
 <w><ana lex="дромитк" gr="N,adj,dir,sg" parts="дром-итк-о" gloss="road-ADJ-DIR.SG"></ana>дромитко</w>
 <w><ana lex="дужакирэл" gr="V,1,sg,pst" parts="дужакир-д-ём" gloss="wait-PST-1SG" trans_en="wait" trans_ru="ждать"></ana>дужакирдём</w>
 <w><ana lex="дума" gr="N,f,voc,sg" parts="дум-э" gloss="thought-VOC.SG" trans_en="thought" trans_ru="мысль"></ana><ana lex="думискирэл" gr="V,3,pl,prs" parts="дум-э" gloss="think-PRS.3PL" trans_en="think" trans_ru="думать"></ana><ana lex="думискирэл" gr="V,sg,imp" parts="дум-э" gloss="think-IMP.SG" trans_en="think" trans_ru="думать"></ana><ana lex="думо" gr="N,m,dir,pl" parts="дум-э" gloss="back-DIR.PL" trans_en="back" trans_ru="спина"></ana>думэ</w>
@@ -4848,7 +4848,7 @@
 <w><ana lex="стройка" gr="N,f,dir,sg" parts="стройк-а" gloss="construction-DIR.SG" trans_en="construction" trans_ru="стройка"></ana><ana lex="стройка" gr="N,f,obl,sg" parts="стройк-а" gloss="construction-OBL.SG" trans_en="construction" trans_ru="стройка"></ana>стройка</w>
 <w><ana lex="стэклытк" gr="N,adj,dir,sg" parts="стэкл-ытк-о" gloss="bottle-ADJ-DIR.SG"></ana><ana lex="стэклытк" gr="N,adj,dir,sg" parts="стэкл-ытк-о" gloss="glass-ADJ-DIR.SG"></ana>стэклытко</w>
 <w><ana lex="совн" gr="V,ptcp,m,dir,sg" parts="су-н-о" gloss="sleep-PTCP-M.DIR.SG"></ana><ana lex="сунэ" gr="N,m,dir,sg" parts="сун-о" gloss="dream-DIR.SG" trans_en="dream" trans_ru="сон"></ana>суно</w>
-<w><ana lex="сха" gr="V,pref,3,sg,pst" parts="с-ха-я" gloss="PREF-eat-PST"></ana><ana lex="схал" gr="V,3,sg,pst" parts="сха-я" gloss="eat-PST" trans_en="eat" trans_ru="съесть"></ana>схая</w>
+<w><ana lex="сха" gr="V,pref,3,sg,pst" parts="с-ха-я" gloss="PREF-eat-PST.3SG"></ana><ana lex="схал" gr="V,3,sg,pst" parts="сха-я" gloss="eat-PST.3SG" trans_en="eat" trans_ru="съесть"></ana>схая</w>
 <w><ana lex="счивн" gr="V,ptcp,m,obl,sg" parts="счи-н-эс" gloss="pour_off-PTCP-M.OBL.SG"></ana><ana lex="счин" gr="V,pref,2,sg,prs" parts="с-чин-эс" gloss="PREF-cut-PRS.2SG"></ana><ana lex="счин" gr="V,pref,2,sg,prs" parts="с-чин-эс" gloss="PREF-write-PRS.2SG"></ana><ana lex="счинэл" gr="V,2,sg,prs" parts="счин-эс" gloss="cut_off-PRS.2SG" trans_en="cut off" trans_ru="срезать"></ana>счинэс</w>
 <w><ana lex="сы" gr="V,3,pl,prs" parts="с-ы" gloss="be-PRS.3PL" trans_en="be" trans_ru="быть"></ana><ana lex="сы" gr="V,3,sg,prs" parts="с-ы" gloss="be-PRS.3SG" trans_en="be" trans_ru="быть"></ana><ana lex="сы" gr="V,cvb" parts="с-ы" gloss="laugh-CVB"></ana><ana lex="сывэл" gr="V,3,pl,prs" parts="сы" gloss="sew" trans_en="sew" trans_ru="шить"></ana><ana lex="сывэл" gr="V,sg,imp" parts="сы" gloss="sew" trans_en="sew" trans_ru="шить"></ana>сы-</w>
 <w><ana lex="сыво" gr="Adj,obl" parts="сыв-онэ" gloss="grey-OBL" trans_en="grey" trans_ru="сивый"></ana>сывонэ</w>
@@ -5079,7 +5079,7 @@
 <w><ana lex="учипн" gr="Adj,nmlz,m,sg,ins" parts="уч-ипн-аса" gloss="tall-NMLZ-INS.SG"></ana><ana lex="учипэн" gr="N,m,sg,ins" parts="учипн-аса" gloss="height-INS.SG" trans_en="height" trans_ru="высота"></ana>учипнаса</w>
 <w><ana lex="фуй" gr="N,f,dir,sg" parts="фуй" gloss="ulcer" trans_en="ulcer" trans_ru="язва"></ana>фуй</w>
 <w><ana lex="хаськирэл" gr="V,2,pl,prs" parts="хаськир-эн" gloss="lose-PRS.2PL" trans_en="lose" trans_ru="терять"></ana><ana lex="хаськирэл" gr="V,3,pl,prs" parts="хаськир-эн" gloss="lose-PRS.3PL" trans_en="lose" trans_ru="терять"></ana><ana lex="хаськирэл" gr="V,pl,imp" parts="хаськир-эн" gloss="lose-2PL" trans_en="lose" trans_ru="терять"></ana>хаськирэн</w>
-<w><ana lex="хал" gr="V,1,sg,pst" parts="ха-ём" gloss="eat-PST" trans_en="eat" trans_ru="есть"></ana>хаём</w>
+<w><ana lex="хал" gr="V,1,sg,pst" parts="ха-ём" gloss="eat-PST.1SG" trans_en="eat" trans_ru="есть"></ana>хаём</w>
 <w><ana lex="хлопко" gr="N,m,dir,sg" parts="хлопк-о" gloss="cotton-DIR.SG" trans_en="cotton, plop" trans_ru="хлопок"></ana>хлопко</w>
 <w><ana lex="хохавэл" gr="V,2,pl,prs" parts="хохав-эна" gloss="lie-PRS.2PL" trans_en="lie" trans_ru="врать"></ana><ana lex="хохавэл" gr="V,3,pl,prs" parts="хохав-эна" gloss="lie-PRS.3PL" trans_en="lie" trans_ru="врать"></ana>хохавэна</w>
 <w><ana lex="художнико" gr="N,m,dir,sg" parts="художник-о" gloss="artist-DIR.SG" trans_en="artist" trans_ru="художник"></ana>художнико</w>
@@ -5504,7 +5504,7 @@
 <w><ana lex="попэр+пэ" gr="V,pref,2,pl,prs,self" parts="по-пэр-на=пэ" gloss="PREF-fall-PRS.2PL=self"></ana><ana lex="попэр+пэ" gr="V,pref,3,pl,prs,self" parts="по-пэр-на=пэ" gloss="PREF-fall-PRS.3PL=self"></ana><ana lex="попэрэл+пэ" gr="V,2,pl,prs,self" parts="попэр-на=пэ" gloss="hit-PRS.2PL=self" trans_en="hit, find_oneself" trans_ru="попасть"></ana><ana lex="попэрэл+пэ" gr="V,3,pl,prs,self" parts="попэр-на=пэ" gloss="hit-PRS.3PL=self" trans_en="hit, find_oneself" trans_ru="попасть"></ana>попэрнапэ</w>
 <w><ana lex="пори" gr="N,f,ins,pl" parts="пор-ьенца" gloss="tail-INS.PL" trans_en="tail" trans_ru="хвост"></ana>порьенца</w>
 <w><ana lex="похарув" gr="V,pref,3,sg,pst" parts="по-хару-д-я" gloss="PREF-scratch-PST-3SG"></ana>похарудя</w>
-<w><ana lex="поха" gr="V,pref,3,sg,pst" parts="по-ха-я" gloss="PREF-eat-PST"></ana><ana lex="похал" gr="V,3,sg,pst" parts="поха-я" gloss="eat-PST" trans_en="eat" trans_ru="поесть"></ana>похая</w>
+<w><ana lex="поха" gr="V,pref,3,sg,pst" parts="по-ха-я" gloss="PREF-eat-PST.3SG"></ana><ana lex="похал" gr="V,3,sg,pst" parts="поха-я" gloss="eat-PST.3SG" trans_en="eat" trans_ru="поесть"></ana>похая</w>
 <w><ana lex="придыкх+пэ" gr="V,pref,3,sg,prs,self" parts="при-дыкх-эла=пэ" gloss="PREF-see-PRS.3SG=self"></ana><ana lex="придыкхэл+пэ" gr="V,3,sg,prs,self" parts="придыкх-эла=пэ" gloss="look_after-PRS.3SG=self" trans_en="look after" trans_ru="присмотреть"></ana>придыкхэлапэ</w>
 <w><ana lex="прикэр" gr="V,pref,2,sg,prs" parts="при-кэр-эс" gloss="PREF-do-PRS.2SG"></ana><ana lex="прикэрэл" gr="V,2,sg,prs" parts="прикэр-эс" gloss="fasten-PRS.2SG" trans_en="fasten" trans_ru="приделать"></ana>прикэрэс</w>
 <w><ana lex="приґал" gr="V,pref,2,pl,prs" parts="при-ґал-ёна" gloss="PREF-learn-PRS.2PL"></ana><ana lex="приґал" gr="V,pref,3,pl,prs" parts="при-ґал-ёна" gloss="PREF-learn-PRS.3PL"></ana><ana lex="приґалёл" gr="V,2,pl,prs" parts="приґал-ёна" gloss="acknowledge-PRS.2PL" trans_en="acknowledge" trans_ru="признать"></ana><ana lex="приґалёл" gr="V,3,pl,prs" parts="приґал-ёна" gloss="acknowledge-PRS.3PL" trans_en="acknowledge" trans_ru="признать"></ana>приґалёна</w>
@@ -8354,7 +8354,7 @@
 <w><ana lex="заухтыл" gr="V,pref,3,sg,prs" parts="за-ухтыл-эл" gloss="PREF-grasp-PRS.3SG"></ana><ana lex="заухтылэл" gr="V,3,sg,prs" parts="заухтыл-эл" gloss="grasp-PRS.3SG" trans_en="grasp, seize" trans_ru="захватить"></ana>заухтылэл</w>
 <w><ana lex="заха" gr="V,pref,3,sg,prs" parts="за-х-ала" gloss="PREF-eat-PRS.3SG"></ana>захала</w>
 <w><ana lex="захачкир" gr="V,caus,3,sg,prs" parts="захач-кир-ла" gloss="light_up-CAUS-PRS.3SG"></ana><ana lex="захачкир" gr="V,pref,3,sg,prs" parts="за-хачкир-ла" gloss="PREF-burn-PRS.3SG"></ana><ana lex="захачкирэл" gr="V,3,sg,prs" parts="захачкир-ла" gloss="light_up-PRS.3SG" trans_en="light up" trans_ru="зажечь"></ana>захачкирла</w>
-<w><ana lex="заха" gr="V,pref,3,sg,pst" parts="за-ха-я" gloss="PREF-eat-PST"></ana>захая</w>
+<w><ana lex="заха" gr="V,pref,3,sg,pst" parts="за-ха-я" gloss="PREF-eat-PST.3SG"></ana>захая</w>
 <w><ana lex="зачив" gr="V,pref,2,sg,prs" parts="за-чив-эс" gloss="PREF-put-PRS.2SG"></ana><ana lex="зачивэл" gr="V,2,sg,prs" parts="зачив-эс" gloss="flood-PRS.2SG" trans_en="flood" trans_ru="залить"></ana>зачивэс</w>
 <w><ana lex="зачин+пэ" gr="V,pref,2,pl,pst,self" parts="за-чин-дл-э=пэ" gloss="PREF-cut-PST-2PL=self"></ana><ana lex="зачин+пэ" gr="V,pref,2,pl,pst,self" parts="за-чин-дл-э=пэ" gloss="PREF-write-PST-2PL=self"></ana><ana lex="зачин+пэ" gr="V,pref,3,pl,pst,self" parts="за-чин-дл-э=пэ" gloss="PREF-cut-PST-3PL=self"></ana><ana lex="зачин+пэ" gr="V,pref,3,pl,pst,self" parts="за-чин-дл-э=пэ" gloss="PREF-write-PST-3PL=self"></ana><ana lex="зачинд+пэ" gr="ptcp,dir,pl,self" parts="зачин-дл-э=пэ" gloss="write_down-PTCP-DIR.PL=self"></ana><ana lex="зачинд+пэ" gr="ptcp,obl,self" parts="зачин-дл-э=пэ" gloss="write_down-PTCP-OBL=self"></ana><ana lex="зачинэл+пэ" gr="V,2,pl,pst,self" parts="зачин-дл-э=пэ" gloss="write_down-PST-2PL=self" trans_en="write down" trans_ru="записать"></ana><ana lex="зачинэл+пэ" gr="V,3,pl,pst,self" parts="зачин-дл-э=пэ" gloss="write_down-PST-3PL=self" trans_en="write down" trans_ru="записать"></ana>зачиндлэпэ</w>
 <w><ana lex="сдж+пэ" gr="pref,2,pl,pst,self" parts="з-г-ын-э=пэ" gloss="PREF-go-PST-2PL=self"></ana><ana lex="сдж+пэ" gr="pref,3,pl,pst,self" parts="з-г-ын-э=пэ" gloss="PREF-go-PST-3PL=self"></ana>згынэпэ</w>
@@ -10170,7 +10170,7 @@
 <w><ana lex="посунг" gr="V,pref,3,sg,pst" parts="по-сунг-ья" gloss="PREF-sniff-PST.3SG"></ana>посунгья</w>
 <w><ana lex="потрад" gr="V,pref,3,sg,pst" parts="по-трад-ы-я" gloss="PREF-go-PST-3SG"></ana><ana lex="потрадэл" gr="V,3,sg,pst" parts="потрад-ы-я" gloss="urge_on-PST-3SG" trans_en="urge on" trans_ru="погнать"></ana>потрадыя</w>
 <w><ana lex="потэрд" gr="V,pref,pl,imp" parts="по-тэрд-ён-те" gloss="PREF-become-2PL-IMP"></ana>потэрдёнте</w>
-<w><ana lex="поха" gr="V,pref,1,pl,pst" parts="по-ха-ям" gloss="PREF-eat-PST"></ana><ana lex="похал" gr="V,1,pl,pst" parts="поха-ям" gloss="eat-PST" trans_en="eat" trans_ru="поесть"></ana>похаям</w>
+<w><ana lex="поха" gr="V,pref,1,pl,pst" parts="по-ха-ям" gloss="PREF-eat-PST.1PL"></ana><ana lex="похал" gr="V,1,pl,pst" parts="поха-ям" gloss="eat-PST.1PL" trans_en="eat" trans_ru="поесть"></ana>похаям</w>
 <w><ana lex="пошун" gr="V,pref,2,sg,prs" parts="по-шун-эс" gloss="PREF-listen-PRS.2SG"></ana><ana lex="пошунэл" gr="V,2,sg,prs" parts="пошун-эс" gloss="listen-PRS.2SG" trans_en="listen" trans_ru="послушать"></ana>пошунэс</w>
 <w><ana lex="практика" gr="N,f,sg,ins" parts="практик-аса" gloss="practice-INS.SG" trans_en="practice" trans_ru="практика"></ana>практикаса</w>
 <w><ana lex="праскута" gr="N,f,loc,sg" parts="праскут-атэ" gloss="Praskuta-LOC.SG" trans_en="Praskuta" trans_ru="Праскута"></ana>праскутатэ</w>
@@ -11508,7 +11508,7 @@
 <w><ana lex="схан" gr="V,ptcp,m,dir,sg" parts="сха-н-о" gloss="eat-PTCP-M.DIR.SG"></ana>схано</w>
 <w><ana lex="сха" gr="V,pref,1,pl,prs" parts="с-х-ас" gloss="PREF-eat-PRS.1PL"></ana><ana lex="сха" gr="V,pref,2,sg,prs" parts="с-х-ас" gloss="PREF-eat-PRS.2SG"></ana><ana lex="схал" gr="V,1,pl,prs" parts="сх-ас" gloss="eat-PRS.1PL" trans_en="eat" trans_ru="съесть"></ana><ana lex="схал" gr="V,2,sg,prs" parts="сх-ас" gloss="eat-PRS.2SG" trans_en="eat" trans_ru="съесть"></ana>схас</w>
 <w><ana lex="схачкир" gr="V,pref,2,pl,pst" parts="с-хачькир-д-э" gloss="PREF-burn-PST-2PL"></ana><ana lex="схачкир" gr="V,pref,3,pl,pst" parts="с-хачькир-д-э" gloss="PREF-burn-PST-3PL"></ana><ana lex="схачкирд" gr="V,ptcp,dir,pl" parts="схачькир-д-э" gloss="burn_down-PTCP-DIR.PL"></ana><ana lex="схачкирд" gr="V,ptcp,obl" parts="схачькир-д-э" gloss="burn_down-PTCP-OBL"></ana><ana lex="схачкирэл" gr="V,2,pl,pst" parts="схачькир-д-э" gloss="burn_down-PST-2PL" trans_en="burn down" trans_ru="сжечь"></ana><ana lex="схачкирэл" gr="V,3,pl,pst" parts="схачькир-д-э" gloss="burn_down-PST-3PL" trans_en="burn down" trans_ru="сжечь"></ana>схачькирдэ</w>
-<w><ana lex="сха" gr="V,pref,1,sg,pst" parts="с-ха-ём" gloss="PREF-eat-PST"></ana><ana lex="схал" gr="V,1,sg,pst" parts="сха-ём" gloss="eat-PST" trans_en="eat" trans_ru="съесть"></ana>схаём</w>
+<w><ana lex="сха" gr="V,pref,1,sg,pst" parts="с-ха-ём" gloss="PREF-eat-PST.1SG"></ana><ana lex="схал" gr="V,1,sg,pst" parts="сха-ём" gloss="eat-PST.1SG" trans_en="eat" trans_ru="съесть"></ana>схаём</w>
 <w><ana lex="счив" gr="V,pref,3,pl,prs" parts="с-чив" gloss="PREF-put"></ana><ana lex="счив" gr="V,pref,sg,imp" parts="с-чив" gloss="PREF-put"></ana><ana lex="счивэл" gr="V,3,pl,prs" parts="счив" gloss="pour_off" trans_en="pour off" trans_ru="слить"></ana><ana lex="счивэл" gr="V,sg,imp" parts="счив" gloss="pour_off" trans_en="pour off" trans_ru="слить"></ana>счив</w>
 <w><ana lex="счив+пэ" gr="V,pref,2,pl,pst,self" parts="с-чи-д-э=пэ" gloss="PREF-put-PST-2PL=self"></ana><ana lex="счив+пэ" gr="V,pref,3,pl,pst,self" parts="с-чи-д-э=пэ" gloss="PREF-put-PST-3PL=self"></ana><ana lex="счивд+пэ" gr="V,ptcp,dir,pl,self" parts="счи-д-э=пэ" gloss="pour_off-PTCP-DIR.PL=self"></ana><ana lex="счивд+пэ" gr="V,ptcp,obl,self" parts="счи-д-э=пэ" gloss="pour_off-PTCP-OBL=self"></ana><ana lex="счивэл+пэ" gr="V,2,pl,pst,self" parts="счи-д-э=пэ" gloss="pour_off-PST-2PL=self" trans_en="pour off" trans_ru="слить"></ana><ana lex="счивэл+пэ" gr="V,3,pl,pst,self" parts="счи-д-э=пэ" gloss="pour_off-PST-3PL=self" trans_en="pour off" trans_ru="слить"></ana>счидэпэ</w>
 <w><ana lex="счив" gr="V,pref,3,sg,pst" parts="с-чи-д-я" gloss="PREF-put-PST-3SG"></ana><ana lex="счивд" gr="V,ptcp,f,obl,sg" parts="счи-д-я" gloss="pour_off-PTCP-F.OBL.SG"></ana><ana lex="счивэл" gr="V,3,sg,pst" parts="счи-д-я" gloss="pour_off-PST-3SG" trans_en="pour off" trans_ru="слить"></ana>счидя</w>
@@ -11539,7 +11539,7 @@
 <w><ana lex="техника" gr="N,f,dir,pl" parts="техник-и" gloss="equipment-DIR.PL" trans_en="equipment, technique" trans_ru="техника"></ana>техники</w>
 <w><ana lex="техника" gr="N,f,obl,pl" parts="техник-эн" gloss="equipment-OBL.PL" trans_en="equipment, technique" trans_ru="техника"></ana>техникэн</w>
 <w><ana lex="тимин" gr="N,f,abl,sg" parts="тимин-атыр" gloss="price-ABL.SG" trans_en="price" trans_ru="цена"></ana>тиминатыр</w>
-<w><ana lex="то+то" gr="Conj" parts="то=-то" gloss="so=INDEF" trans_en="so" trans_ru="то"></ana><ana lex="то+то" gr="cl" parts="то=-то" gloss="INDEF=INDEF" trans_en="some" trans_ru="то"></ana>то-то</w>
+<w><ana lex="то+то" gr="Conj,cl" parts="то=-то" gloss="so=INDEF" trans_en="so" trans_ru="то"></ana><ana lex="то+то" gr="cl" parts="то=-то" gloss="INDEF=INDEF" trans_en="some" trans_ru="то"></ana>то-то</w>
 <w><ana lex="товаришшё" gr="N,m,loc,pl" parts="товаришш-ендэ" gloss="comrade-LOC.PL" trans_en="comrade" trans_ru="товарищ"></ana>товаришшендэ</w>
 <w><ana lex="торба" gr="N,f,dir,sg" parts="торб-а" gloss="bag-DIR.SG" trans_en="bag" trans_ru="сумка"></ana><ana lex="торба" gr="N,f,obl,sg" parts="торб-а" gloss="bag-OBL.SG" trans_en="bag" trans_ru="сумка"></ana>торба</w>
 <w><ana lex="торба" gr="N,f,sg,ins" parts="торб-аса" gloss="bag-INS.SG" trans_en="bag" trans_ru="сумка"></ana>торбаса</w>
@@ -11646,7 +11646,7 @@
 <w><ana lex="хасибн" gr="V,nmlz,m,abl,sg" parts="хас-ибн-астыр" gloss="get_lost-NMLZ-ABL.SG"></ana><ana lex="хасибэ" gr="N,m,abl,sg" parts="хасибн-астыр" gloss="death-ABL.SG" trans_en="death" trans_ru="гибель"></ana>хасибнастыр</w>
 <w><ana lex="хаскир" gr="V,caus,3,pl,prs" parts="хас-кир" gloss="get_lost-CAUS"></ana><ana lex="хаскир" gr="V,caus,sg,imp" parts="хас-кир" gloss="get_lost-CAUS"></ana><ana lex="хаськирэл" gr="V,3,pl,prs" parts="хаскир" gloss="lose" trans_en="lose" trans_ru="терять"></ana><ana lex="хаськирэл" gr="V,sg,imp" parts="хаскир" gloss="lose" trans_en="lose" trans_ru="терять"></ana>хаскир</w>
 <w><ana lex="хачкирэл" gr="V,3,sg,prs" parts="хачькир-ла" gloss="burn-PRS.3SG" trans_en="burn" trans_ru="жечь"></ana>хачькирла</w>
-<w><ana lex="хал" gr="V,2,sg,pst" parts="ха-ян" gloss="eat-PST" trans_en="eat" trans_ru="есть"></ana>хаян</w>
+<w><ana lex="хал" gr="V,2,sg,pst" parts="ха-ян" gloss="eat-PST.2SG" trans_en="eat" trans_ru="есть"></ana>хаян</w>
 <w><ana lex="хвасю" gr="N,m,gen,sg,f,dir" parts="хвас-юскир-и" gloss="Khvasyu-GEN.SG-F.DIR.SG" trans_en="Khvasyu" trans_ru="Хвасю"></ana>хвасюскири</w>
 <w><ana lex="ходинэл" gr="V,3,pl,prs" parts="ходин-э" gloss="walk-PRS.3PL" trans_en="walk" trans_ru="ходить"></ana><ana lex="ходинэл" gr="V,sg,imp" parts="ходин-э" gloss="walk-IMP.SG" trans_en="walk" trans_ru="ходить"></ana>ходинэ</w>
 <w><ana lex="холзано" gr="N,m,loc,sg" parts="холзан-остэ" gloss="Kholzano-LOC.SG" trans_en="Kholzano" trans_ru="Холзано"></ana>холзаностэ</w>
@@ -13224,7 +13224,7 @@
 <w><ana lex="хаскир+пэ" gr="V,caus,3,sg,prs,self" parts="хас-кир-ла=пэ" gloss="get_lost-CAUS-PRS.3SG=self"></ana><ana lex="хаськирэл+пэ" gr="V,3,sg,prs,self" parts="хаскир-ла=пэ" gloss="lose-PRS.3SG=self" trans_en="lose" trans_ru="терять"></ana>хаскирлапэ</w>
 <w><ana lex="хаскир" gr="V,caus,3,sg,prs" parts="хас-кир-эл" gloss="get_lost-CAUS-PRS.3SG"></ana><ana lex="хаськирэл" gr="V,3,sg,prs" parts="хаскир-эл" gloss="lose-PRS.3SG" trans_en="lose" trans_ru="терять"></ana>хаскирэл</w>
 <w><ana lex="хачкирэл" gr="V,2,pl,prs" parts="хачькир-на" gloss="burn-PRS.2PL" trans_en="burn" trans_ru="жечь"></ana><ana lex="хачкирэл" gr="V,3,pl,prs" parts="хачькир-на" gloss="burn-PRS.3PL" trans_en="burn" trans_ru="жечь"></ana>хачькирна</w>
-<w><ana lex="хал" gr="V,1,pl,pst" parts="ха-ям" gloss="eat-PST" trans_en="eat" trans_ru="есть"></ana>хаям</w>
+<w><ana lex="хал" gr="V,1,pl,pst" parts="ха-ям" gloss="eat-PST.1PL" trans_en="eat" trans_ru="есть"></ana>хаям</w>
 <w><ana lex="хлопинэл" gr="V,3,pl,prs" parts="хлоп" gloss="clap" trans_en="clap" trans_ru="хлопать"></ana><ana lex="хлопинэл" gr="V,sg,imp" parts="хлоп" gloss="clap" trans_en="clap" trans_ru="хлопать"></ana>хлоп</w>
 <w><ana lex="холов" gr="N,adj,m,obl,pl,abl" parts="хол-ов-эн-дыр" gloss="anger-ADJ-M.OBL.PL-ABL"></ana><ana lex="холова" gr="N,m,abl,pl" parts="холов-эндыр" gloss="pants-ABL.PL" trans_en="pants" trans_ru="штаны"></ana>холовэндыр</w>
 <w><ana lex="холякирэл" gr="V,2,pl,hab" parts="холякир-н-ас" gloss="make_angry-PRS.2PL-HAB" trans_en="make angry" trans_ru="злить"></ana><ana lex="холякирэл" gr="V,3,pl,hab" parts="холякир-н-ас" gloss="make_angry-PRS.3PL-HAB" trans_en="make angry" trans_ru="злить"></ana>холякирнас</w>
@@ -14473,7 +14473,7 @@
 <w><ana lex="обухтыл" gr="V,pref,2,pl,prs" parts="об-ухтыл-на" gloss="PREF-grasp-PRS.2PL"></ana><ana lex="обухтыл" gr="V,pref,3,pl,prs" parts="об-ухтыл-на" gloss="PREF-grasp-PRS.3PL"></ana><ana lex="обухтылэл" gr="V,2,pl,prs" parts="обухтыл-на" gloss="enfold-PRS.2PL" trans_en="enfold" trans_ru="обхватить"></ana><ana lex="обухтылэл" gr="V,3,pl,prs" parts="обухтыл-на" gloss="enfold-PRS.3PL" trans_en="enfold" trans_ru="обхватить"></ana>обухтылна</w>
 <w><ana lex="обухтылы" gr="V,cvb" parts="обухтыл-ы" gloss="enfold-CVB"></ana>обухтылы</w>
 <w><ana lex="обухтыл" gr="V,pref,2,pl,prs" parts="об-ухтыл-эна" gloss="PREF-grasp-PRS.2PL"></ana><ana lex="обухтыл" gr="V,pref,3,pl,prs" parts="об-ухтыл-эна" gloss="PREF-grasp-PRS.3PL"></ana><ana lex="обухтылэл" gr="V,2,pl,prs" parts="обухтыл-эна" gloss="enfold-PRS.2PL" trans_en="enfold" trans_ru="обхватить"></ana><ana lex="обухтылэл" gr="V,3,pl,prs" parts="обухтыл-эна" gloss="enfold-PRS.3PL" trans_en="enfold" trans_ru="обхватить"></ana>обухтылэна</w>
-<w><ana lex="обха+пэ" gr="V,pref,3,sg,pst,self" parts="об-ха-я=пэ" gloss="PREF-eat-PST=self"></ana><ana lex="обхал+пэ" gr="V,3,sg,pst,self" parts="обха-я=пэ" gloss="eat_around-PST=self" trans_en="eat around" trans_ru="объесть"></ana>обхаяпэ</w>
+<w><ana lex="обха+пэ" gr="V,pref,3,sg,pst,self" parts="об-ха-я=пэ" gloss="PREF-eat-PST.3SG=self"></ana><ana lex="обхал+пэ" gr="V,3,sg,pst,self" parts="обха-я=пэ" gloss="eat_around-PST.3SG=self" trans_en="eat around" trans_ru="объесть"></ana>обхаяпэ</w>
 <w><ana lex="обхохав" gr="V,pref,3,sg,prs" parts="об-хохав-эл" gloss="PREF-lie-PRS.3SG"></ana><ana lex="обхохавэл" gr="V,3,sg,prs" parts="обхохав-эл" gloss="cheat-PRS.3SG" trans_en="cheat" trans_ru="обмануть"></ana>обхохавэл</w>
 <w><ana lex="обчив" gr="V,pref,3,sg,prs" parts="об-чив-эла" gloss="PREF-put-PRS.3SG"></ana><ana lex="обчивэл" gr="V,3,sg,prs" parts="обчив-эла" gloss="pour_over-PRS.3SG" trans_en="pour over" trans_ru="облить"></ana>обчивэла</w>
 <w><ana lex="обчив" gr="V,pref,2,pl,prs" parts="об-чив-эна" gloss="PREF-put-PRS.2PL"></ana><ana lex="обчив" gr="V,pref,3,pl,prs" parts="об-чив-эна" gloss="PREF-put-PRS.3PL"></ana><ana lex="обчивэл" gr="V,2,pl,prs" parts="обчив-эна" gloss="pour_over-PRS.2PL" trans_en="pour over" trans_ru="облить"></ana><ana lex="обчивэл" gr="V,3,pl,prs" parts="обчив-эна" gloss="pour_over-PRS.3PL" trans_en="pour over" trans_ru="облить"></ana>обчивэна</w>
@@ -15233,7 +15233,7 @@
 <w><ana lex="сха" gr="V,pref,1,sg,prs" parts="с-х-ава" gloss="PREF-eat-PRS.1SG"></ana><ana lex="схал" gr="V,1,sg,prs" parts="сх-ава" gloss="eat-PRS.1SG" trans_en="eat" trans_ru="съесть"></ana>схава</w>
 <w><ana lex="сха" gr="V,pref,1,pl,prs" parts="с-х-аса" gloss="PREF-eat-PRS.1PL"></ana><ana lex="сха" gr="V,pref,2,sg,prs" parts="с-х-аса" gloss="PREF-eat-PRS.2SG"></ana><ana lex="схал" gr="V,1,pl,prs" parts="сх-аса" gloss="eat-PRS.1PL" trans_en="eat" trans_ru="съесть"></ana><ana lex="схал" gr="V,2,sg,prs" parts="сх-аса" gloss="eat-PRS.2SG" trans_en="eat" trans_ru="съесть"></ana>схаса</w>
 <w><ana lex="схач" gr="V,pref,3,sg,prs" parts="с-хач-ёл" gloss="PREF-burn-PRS.3SG"></ana><ana lex="схачёл" gr="V,3,sg,prs" parts="схач-ёл" gloss="burn_down-PRS.3SG" trans_en="burn down" trans_ru="сгореть"></ana>схачёл</w>
-<w><ana lex="сха" gr="V,pref,1,pl,pst" parts="с-ха-ям" gloss="PREF-eat-PST"></ana><ana lex="схал" gr="V,1,pl,pst" parts="сха-ям" gloss="eat-PST" trans_en="eat" trans_ru="съесть"></ana>схаям</w>
+<w><ana lex="сха" gr="V,pref,1,pl,pst" parts="с-ха-ям" gloss="PREF-eat-PST.1PL"></ana><ana lex="схал" gr="V,1,pl,pst" parts="сха-ям" gloss="eat-PST.1PL" trans_en="eat" trans_ru="съесть"></ana>схаям</w>
 <w><ana lex="сцена" gr="N,f,voc,sg" parts="сцен-е" gloss="stage-VOC.SG" trans_en="stage" trans_ru="сцена"></ana>сцене</w>
 <w><ana lex="счив" gr="V,pref,2,sg,prs" parts="с-чив-эс" gloss="PREF-put-PRS.2SG"></ana><ana lex="счивэл" gr="V,2,sg,prs" parts="счив-эс" gloss="pour_off-PRS.2SG" trans_en="pour off" trans_ru="слить"></ana>счивэс</w>
 <w><ana lex="счинд" gr="V,pref,3,sg,pst" parts="с-чинд-ы-я" gloss="PREF-burst-PST-3SG"></ana>счиндыя</w>
@@ -18624,7 +18624,7 @@
 <w><ana lex="товаро" gr="N,m,sg,ins" parts="товар-оса" gloss="goods-INS.SG" trans_en="goods" trans_ru="товар"></ana>товароса</w>
 <w><ana lex="товаро" gr="N,m,ins,pl" parts="товар-энса" gloss="goods-INS.PL" trans_en="goods" trans_ru="товар"></ana>товарэнса</w>
 <w><ana lex="товаро" gr="N,m,ins,pl" parts="товар-энца" gloss="goods-INS.PL" trans_en="goods" trans_ru="товар"></ana>товарэнца</w>
-<w><ana lex="то+да" gr="Conj" parts="то=да" gloss="so=INDEF" trans_en="so" trans_ru="то"></ana><ana lex="то+да" gr="cl" parts="то=да" gloss="INDEF=INDEF" trans_en="some" trans_ru="то"></ana>тода</w>
+<w><ana lex="то+да" gr="Conj,cl" parts="то=да" gloss="so=INDEF" trans_en="so" trans_ru="то"></ana><ana lex="то+да" gr="cl" parts="то=да" gloss="INDEF=INDEF" trans_en="some" trans_ru="то"></ana>тода</w>
 <w><ana lex="толкинэл" gr="V,2,pl,prs" parts="толкин-эна" gloss="push-PRS.2PL" trans_en="push" trans_ru="толкать"></ana><ana lex="толкинэл" gr="V,3,pl,prs" parts="толкин-эна" gloss="push-PRS.3PL" trans_en="push" trans_ru="толкать"></ana>толкинэна</w>
 <w><ana lex="только" gr="Adv" parts="только" gloss="only" trans_en="only" trans_ru="только"></ana>только-</w>
 <w><ana lex="тонынэл" gr="V,2,pl,prs" parts="тон-на" gloss="sink-PRS.2PL" trans_en="sink" trans_ru="тонуть"></ana><ana lex="тонынэл" gr="V,3,pl,prs" parts="тон-на" gloss="sink-PRS.3PL" trans_en="sink" trans_ru="тонуть"></ana>тонна</w>
@@ -19946,7 +19946,7 @@
 <w><ana lex="встретинэл+пэ" gr="V,2,pl,prs,self" parts="встретин-эн=пэ" gloss="meet-PRS.2PL=self" trans_en="meet" trans_ru="встречать"></ana><ana lex="встретинэл+пэ" gr="V,3,pl,prs,self" parts="встретин-эн=пэ" gloss="meet-PRS.3PL=self" trans_en="meet" trans_ru="встречать"></ana><ana lex="встретинэл+пэ" gr="V,pl,imp,self" parts="встретин-эн=пэ" gloss="meet-2PL=self" trans_en="meet" trans_ru="встречать"></ana>встретинэнпэ</w>
 <w><ana lex="встретинд+пэ" gr="V,ptcp,f,obl,sg,self" parts="встрэтин-д-я=пэ" gloss="meet-PTCP-F.OBL.SG=self"></ana><ana lex="встретинэл+пэ" gr="V,3,sg,pst,self" parts="встрэтин-д-я=пэ" gloss="meet-PST-3SG=self" trans_en="meet" trans_ru="встречать"></ana>встрэтиндяпэ</w>
 <w><ana lex="вступительно" gr="Adj,obl" parts="вступительн-онэ" gloss="introductory-OBL" trans_en="introductory" trans_ru="вступительный"></ana>вступительнонэ</w>
-<w><ana lex="взха+пэ" gr="pref,3,sg,pst,self" parts="вс-ха-я=пэ" gloss="PREF-eat-PST=self"></ana><ana lex="всха+пэ" gr="V,pref,3,sg,pst,self" parts="в-сха-я=пэ" gloss="PREF-eat-PST=self"></ana>всхаяпэ</w>
+<w><ana lex="взха+пэ" gr="pref,3,sg,pst,self" parts="вс-ха-я=пэ" gloss="PREF-eat-PST.3SG=self"></ana><ana lex="всха+пэ" gr="V,pref,3,sg,pst,self" parts="в-сха-я=пэ" gloss="PREF-eat-PST.3SG=self"></ana>всхаяпэ</w>
 <w><ana lex="взчюрд" gr="pref,1,sg,pst" parts="вс-чюрд-ы-ём" gloss="PREF-throw-PST-1SG"></ana><ana lex="всчюрд" gr="V,pref,1,sg,pst" parts="в-счюрд-ы-ём" gloss="PREF-throw_off-PST-1SG"></ana>всчюрдыём</w>
 <w><ana lex="взчюрд" gr="pref,3,sg,prs" parts="вс-чюрд-эла" gloss="PREF-throw-PRS.3SG"></ana><ana lex="всчюрд" gr="V,pref,3,sg,prs" parts="в-счюрд-эла" gloss="PREF-throw_off-PRS.3SG"></ana>всчюрдэла</w>
 <w><ana lex="втоптын" gr="V,pref,2,pl,hab" parts="в-топтын-эн-ас" gloss="PREF-stamp-PRS.2PL-HAB"></ana><ana lex="втоптын" gr="V,pref,3,pl,hab" parts="в-топтын-эн-ас" gloss="PREF-stamp-PRS.3PL-HAB"></ana>втоптынэнас</w>
@@ -19964,7 +19964,7 @@
 <w><ana lex="вузо" gr="N,m,dir,sg" parts="вуз-о" gloss="higher_education-DIR.SG" trans_en="institute of higher education" trans_ru="вуз"></ana>вузо</w>
 <w><ana lex="вузо" gr="N,m,dir,pl" parts="вуз-э" gloss="higher_education-DIR.PL" trans_en="institute of higher education" trans_ru="вуз"></ana>вузэ</w>
 <w><ana lex="вурма" gr="N,f,sg,ins" parts="вурм-аса" gloss="surname-INS.SG" trans_en="surname" trans_ru="фамилия"></ana>вурмаса</w>
-<w><ana lex="вха+пэ" gr="V,pref,3,sg,pst,self" parts="в-ха-я=пэ" gloss="PREF-eat-PST=self"></ana>вхаяпэ</w>
+<w><ana lex="вха+пэ" gr="V,pref,3,sg,pst,self" parts="в-ха-я=пэ" gloss="PREF-eat-PST.3SG=self"></ana>вхаяпэ</w>
 <w><ana lex="вчив" gr="V,pref,1,sg,pst" parts="в-чи-д-ём" gloss="PREF-put-PST-1SG"></ana>вчидём</w>
 <w><ana lex="вчин+пэ" gr="V,pref,3,sg,pst,self" parts="в-чин-д-я=пэ" gloss="PREF-cut-PST-3SG=self"></ana><ana lex="вчин+пэ" gr="V,pref,3,sg,pst,self" parts="в-чин-д-я=пэ" gloss="PREF-write-PST-3SG=self"></ana><ana lex="вчинд+пэ" gr="V,pref,3,sg,pst,self" parts="в-чинд-я=пэ" gloss="PREF-burst-PST=self"></ana>вчиндяпэ</w>
 <w><ana lex="вчин" gr="V,pref,2,sg,prs" parts="в-чин-эс" gloss="PREF-cut-PRS.2SG"></ana><ana lex="вчин" gr="V,pref,2,sg,prs" parts="в-чин-эс" gloss="PREF-write-PRS.2SG"></ana>вчинэс</w>
@@ -22526,7 +22526,7 @@
 <w><ana lex="обхачкир" gr="V,pref,3,sg,prs" parts="об-хачкир-ла" gloss="PREF-burn-PRS.3SG"></ana>обхачкирла</w>
 <w><ana lex="обхачкир" gr="V,pref,3,sg,hab" parts="об-хачькир-л-ас" gloss="PREF-burn-PRS.3SG-HAB"></ana>обхачькирлас</w>
 <w><ana lex="обхач" gr="V,pref,3,sg,prs" parts="об-хач-ёла" gloss="PREF-burn-PRS.3SG"></ana>обхачёла</w>
-<w><ana lex="обха+пэ" gr="V,pref,1,sg,pst,self" parts="об-ха-ём=пэ" gloss="PREF-eat-PST=self"></ana><ana lex="обхал+пэ" gr="V,1,sg,pst,self" parts="обха-ём=пэ" gloss="eat_around-PST=self" trans_en="eat around" trans_ru="объесть"></ana>обхаёмпэ</w>
+<w><ana lex="обха+пэ" gr="V,pref,1,sg,pst,self" parts="об-ха-ём=пэ" gloss="PREF-eat-PST.1SG=self"></ana><ana lex="обхал+пэ" gr="V,1,sg,pst,self" parts="обха-ём=пэ" gloss="eat_around-PST.1SG=self" trans_en="eat around" trans_ru="объесть"></ana>обхаёмпэ</w>
 <w><ana lex="обхохав" gr="V,pref,3,pl,prs" parts="об-хохав" gloss="PREF-lie"></ana><ana lex="обхохав" gr="V,pref,sg,imp" parts="об-хохав" gloss="PREF-lie"></ana><ana lex="обхохавэл" gr="V,3,pl,prs" parts="обхохав" gloss="cheat" trans_en="cheat" trans_ru="обмануть"></ana><ana lex="обхохавэл" gr="V,sg,imp" parts="обхохав" gloss="cheat" trans_en="cheat" trans_ru="обмануть"></ana>обхохав</w>
 <w><ana lex="обхохав" gr="V,pref,3,sg,hab" parts="об-хохав-эл-ас" gloss="PREF-lie-PRS.3SG-HAB"></ana><ana lex="обхохавэл" gr="V,3,sg,hab" parts="обхохав-эл-ас" gloss="cheat-PRS.3SG-HAB" trans_en="cheat" trans_ru="обмануть"></ana>обхохавэлас</w>
 <w><ana lex="обхохав" gr="V,pref,2,pl,prs" parts="об-хохав-эн" gloss="PREF-lie-PRS.2PL"></ana><ana lex="обхохав" gr="V,pref,3,pl,prs" parts="об-хохав-эн" gloss="PREF-lie-PRS.3PL"></ana><ana lex="обхохав" gr="V,pref,pl,imp" parts="об-хохав-эн" gloss="PREF-lie-2PL"></ana><ana lex="обхохавэл" gr="V,2,pl,prs" parts="обхохав-эн" gloss="cheat-PRS.2PL" trans_en="cheat" trans_ru="обмануть"></ana><ana lex="обхохавэл" gr="V,3,pl,prs" parts="обхохав-эн" gloss="cheat-PRS.3PL" trans_en="cheat" trans_ru="обмануть"></ana><ana lex="обхохавэл" gr="V,pl,imp" parts="обхохав-эн" gloss="cheat-2PL" trans_en="cheat" trans_ru="обмануть"></ana>обхохавэн</w>
@@ -23094,7 +23094,7 @@
 <w><ana lex="пириха" gr="V,pref,3,sg,prs" parts="пири-х-ала" gloss="PREF-eat-PRS.3SG"></ana>пирихала</w>
 <w><ana lex="пириха+пэ" gr="V,pref,2,pl,prs,self" parts="пири-х-ана=пэ" gloss="PREF-eat-PRS.2PL=self"></ana><ana lex="пириха+пэ" gr="V,pref,3,pl,prs,self" parts="пири-х-ана=пэ" gloss="PREF-eat-PRS.3PL=self"></ana>пириханапэ</w>
 <w><ana lex="пириха" gr="V,pref,1,pl,prs" parts="пири-х-ас" gloss="PREF-eat-PRS.1PL"></ana><ana lex="пириха" gr="V,pref,2,sg,prs" parts="пири-х-ас" gloss="PREF-eat-PRS.2SG"></ana>пирихас</w>
-<w><ana lex="пириха" gr="V,pref,3,sg,pst" parts="пири-ха-я" gloss="PREF-eat-PST"></ana>пирихая</w>
+<w><ana lex="пириха" gr="V,pref,3,sg,pst" parts="пири-ха-я" gloss="PREF-eat-PST.3SG"></ana>пирихая</w>
 <w><ana lex="пиричив+пэ" gr="V,pref,2,pl,prs,self" parts="пири-чив-эна=пэ" gloss="PREF-put-PRS.2PL=self"></ana><ana lex="пиричив+пэ" gr="V,pref,3,pl,prs,self" parts="пири-чив-эна=пэ" gloss="PREF-put-PRS.3PL=self"></ana>пиричивэнапэ</w>
 <w><ana lex="пиричив" gr="V,pref,2,pl,hab" parts="пири-чив-эн-ас" gloss="PREF-put-PRS.2PL-HAB"></ana><ana lex="пиричив" gr="V,pref,3,pl,hab" parts="пири-чив-эн-ас" gloss="PREF-put-PRS.3PL-HAB"></ana>пиричивэнас</w>
 <w><ana lex="пиричив" gr="V,pref,2,sg,prs" parts="пири-чив-эс" gloss="PREF-put-PRS.2SG"></ana>пиричивэс</w>
@@ -23521,7 +23521,7 @@
 <w><ana lex="похарув" gr="V,pref,2,pl,pst" parts="по-хару-д-э" gloss="PREF-scratch-PST-2PL"></ana><ana lex="похарув" gr="V,pref,3,pl,pst" parts="по-хару-д-э" gloss="PREF-scratch-PST-3PL"></ana>похарудэ</w>
 <w><ana lex="похарув+пэ" gr="V,pref,3,sg,pst,self" parts="по-хару-д-я=пэ" gloss="PREF-scratch-PST-3SG=self"></ana>похарудяпэ</w>
 <w><ana lex="похаськир" gr="V,pref,3,sg,prs" parts="по-хаськир-эла" gloss="PREF-lose-PRS.3SG"></ana>похаськирэла</w>
-<w><ana lex="поха" gr="V,pref,1,sg,pst" parts="по-ха-ём" gloss="PREF-eat-PST"></ana><ana lex="похал" gr="V,1,sg,pst" parts="поха-ём" gloss="eat-PST" trans_en="eat" trans_ru="поесть"></ana>похаём</w>
+<w><ana lex="поха" gr="V,pref,1,sg,pst" parts="по-ха-ём" gloss="PREF-eat-PST.1SG"></ana><ana lex="похал" gr="V,1,sg,pst" parts="поха-ём" gloss="eat-PST.1SG" trans_en="eat" trans_ru="поесть"></ana>похаём</w>
 <w><ana lex="походин" gr="V,pref,2,pl,prs" parts="по-ход-на" gloss="PREF-walk-PRS.2PL"></ana><ana lex="походин" gr="V,pref,3,pl,prs" parts="по-ход-на" gloss="PREF-walk-PRS.3PL"></ana>походна</w>
 <w><ana lex="походо" gr="N,m,obl,sg" parts="поход-ос" gloss="hike-OBL.SG" trans_en="hike, campaign" trans_ru="поход"></ana>походос</w>
 <w><ana lex="походо" gr="N,m,gen,pl,dir" parts="поход-энгир-э" gloss="hike-GEN.PL-DIR.PL" trans_en="hike, campaign" trans_ru="поход"></ana><ana lex="походо" gr="N,m,gen,pl,obl" parts="поход-энгир-э" gloss="hike-GEN.PL-OBL" trans_en="hike, campaign" trans_ru="поход"></ana>походэнгирэ</w>
@@ -23886,7 +23886,7 @@
 <w><ana lex="прохач" gr="V,pref,3,sg,pst" parts="про-хач-и-я" gloss="PREF-burn-PST-3SG"></ana>прохачия</w>
 <w><ana lex="прохачкир" gr="V,pref,2,pl,pst" parts="про-хачкир-д-э" gloss="PREF-burn-PST-2PL"></ana><ana lex="прохачкир" gr="V,pref,3,pl,pst" parts="про-хачкир-д-э" gloss="PREF-burn-PST-3PL"></ana>прохачкирдэ</w>
 <w><ana lex="прохачкир" gr="V,pref,2,pl,prs" parts="про-хачкир-на" gloss="PREF-burn-PRS.2PL"></ana><ana lex="прохачкир" gr="V,pref,3,pl,prs" parts="про-хачкир-на" gloss="PREF-burn-PRS.3PL"></ana>прохачкирна</w>
-<w><ana lex="проха" gr="V,pref,3,sg,pst" parts="про-ха-я" gloss="PREF-eat-PST"></ana>прохая</w>
+<w><ana lex="проха" gr="V,pref,3,sg,pst" parts="про-ха-я" gloss="PREF-eat-PST.3SG"></ana>прохая</w>
 <w><ana lex="проходо" gr="N,m,sg,ins" parts="проход-оса" gloss="passage-INS.SG" trans_en="passage" trans_ru="проход"></ana>проходоса</w>
 <w><ana lex="прочив" gr="V,pref,2,pl,prs" parts="про-чив-эна" gloss="PREF-put-PRS.2PL"></ana><ana lex="прочив" gr="V,pref,3,pl,prs" parts="про-чив-эна" gloss="PREF-put-PRS.3PL"></ana><ana lex="прочивэл" gr="V,2,pl,prs" parts="прочив-эна" gloss="spill-PRS.2PL" trans_en="spill" trans_ru="пролить"></ana><ana lex="прочивэл" gr="V,3,pl,prs" parts="прочив-эна" gloss="spill-PRS.3PL" trans_en="spill" trans_ru="пролить"></ana>прочивэна</w>
 <w><ana lex="прочив+пэ" gr="V,pref,2,pl,prs,self" parts="про-чив-эна=пэ" gloss="PREF-put-PRS.2PL=self"></ana><ana lex="прочив+пэ" gr="V,pref,3,pl,prs,self" parts="про-чив-эна=пэ" gloss="PREF-put-PRS.3PL=self"></ana><ana lex="прочивэл+пэ" gr="V,2,pl,prs,self" parts="прочив-эна=пэ" gloss="spill-PRS.2PL=self" trans_en="spill" trans_ru="пролить"></ana><ana lex="прочивэл+пэ" gr="V,3,pl,prs,self" parts="прочив-эна=пэ" gloss="spill-PRS.3PL=self" trans_en="spill" trans_ru="пролить"></ana>прочивэнапэ</w>
@@ -24935,7 +24935,7 @@
 <w><ana lex="схачкир" gr="V,pref,1,sg,pst" parts="с-хачькир-д-ём" gloss="PREF-burn-PST-1SG"></ana><ana lex="схачкирэл" gr="V,1,sg,pst" parts="схачькир-д-ём" gloss="burn_down-PST-1SG" trans_en="burn down" trans_ru="сжечь"></ana>схачькирдём</w>
 <w><ana lex="схачкирибн" gr="V,nmlz,m,abl,sg" parts="схачькир-ибн-астыр" gloss="burn_down-NMLZ-ABL.SG"></ana>схачькирибнастыр</w>
 <w><ana lex="схач" gr="V,pref,2,pl,prs" parts="с-хач-ён" gloss="PREF-burn-PRS.2PL"></ana><ana lex="схач" gr="V,pref,3,pl,prs" parts="с-хач-ён" gloss="PREF-burn-PRS.3PL"></ana><ana lex="схач" gr="V,pref,pl,imp" parts="с-хач-ён" gloss="PREF-burn-2PL"></ana><ana lex="схачёл" gr="V,2,pl,prs" parts="схач-ён" gloss="burn_down-PRS.2PL" trans_en="burn down" trans_ru="сгореть"></ana><ana lex="схачёл" gr="V,3,pl,prs" parts="схач-ён" gloss="burn_down-PRS.3PL" trans_en="burn down" trans_ru="сгореть"></ana><ana lex="схачёл" gr="V,pl,imp" parts="схач-ён" gloss="burn_down-2PL" trans_en="burn down" trans_ru="сгореть"></ana>схачён</w>
-<w><ana lex="сха" gr="V,pref,2,sg,pst" parts="с-ха-ян" gloss="PREF-eat-PST"></ana><ana lex="схал" gr="V,2,sg,pst" parts="сха-ян" gloss="eat-PST" trans_en="eat" trans_ru="съесть"></ana>схаян</w>
+<w><ana lex="сха" gr="V,pref,2,sg,pst" parts="с-ха-ян" gloss="PREF-eat-PST.2SG"></ana><ana lex="схал" gr="V,2,sg,pst" parts="сха-ян" gloss="eat-PST.2SG" trans_en="eat" trans_ru="съесть"></ana>схаян</w>
 <w><ana lex="сцена" gr="N,f,abl,sg" parts="сцэн-атыр" gloss="stage-ABL.SG" trans_en="stage" trans_ru="сцена"></ana>сцэнатыр</w>
 <w><ana lex="счив+пэ" gr="V,pref,2,pl,prs,self" parts="с-чив-эна=пэ" gloss="PREF-put-PRS.2PL=self"></ana><ana lex="счив+пэ" gr="V,pref,3,pl,prs,self" parts="с-чив-эна=пэ" gloss="PREF-put-PRS.3PL=self"></ana><ana lex="счивэл+пэ" gr="V,2,pl,prs,self" parts="счив-эна=пэ" gloss="pour_off-PRS.2PL=self" trans_en="pour off" trans_ru="слить"></ana><ana lex="счивэл+пэ" gr="V,3,pl,prs,self" parts="счив-эна=пэ" gloss="pour_off-PRS.3PL=self" trans_en="pour off" trans_ru="слить"></ana>счивэнапэ</w>
 <w><ana lex="счив+пэ" gr="V,pref,2,pl,hab,self" parts="с-чив-эн-ас=пэ" gloss="PREF-put-PRS.2PL-HAB=self"></ana><ana lex="счив+пэ" gr="V,pref,3,pl,hab,self" parts="с-чив-эн-ас=пэ" gloss="PREF-put-PRS.3PL-HAB=self"></ana><ana lex="счивэл+пэ" gr="V,2,pl,hab,self" parts="счив-эн-ас=пэ" gloss="pour_off-PRS.2PL-HAB=self" trans_en="pour off" trans_ru="слить"></ana><ana lex="счивэл+пэ" gr="V,3,pl,hab,self" parts="счив-эн-ас=пэ" gloss="pour_off-PRS.3PL-HAB=self" trans_en="pour off" trans_ru="слить"></ana>счивэнаспэ</w>
@@ -26650,7 +26650,7 @@
 <w><ana lex="пори" gr="N,f,sg,ins" parts="пор-ьяса" gloss="tail-INS.SG" trans_en="tail" trans_ru="хвост"></ana>-порьяса</w>
 <w><ana lex="постын" gr="N,m,dir,sg" parts="постын" gloss="fur_coat" trans_en="fur coat" trans_ru="шуба"></ana>-постын</w>
 <w><ana lex="постын" gr="N,m,abl,sg" parts="постын-эстыр" gloss="fur_coat-ABL.SG" trans_en="fur coat" trans_ru="шуба"></ana>-постынэстыр</w>
-<w><ana lex="поха" gr="V,pref,3,sg,pst" parts="по-ха-я" gloss="PREF-eat-PST"></ana><ana lex="похал" gr="V,3,sg,pst" parts="поха-я" gloss="eat-PST" trans_en="eat" trans_ru="поесть"></ana>-похая</w>
+<w><ana lex="поха" gr="V,pref,3,sg,pst" parts="по-ха-я" gloss="PREF-eat-PST.3SG"></ana><ana lex="похал" gr="V,3,sg,pst" parts="поха-я" gloss="eat-PST.3SG" trans_en="eat" trans_ru="поесть"></ana>-похая</w>
 <w><ana lex="похтан" gr="N,m,dir,sg" parts="похтан" gloss="fabric" trans_en="fabric" trans_ru="ткань"></ana>-похтан</w>
 <w><ana lex="поэто" gr="N,m,dir,pl" parts="поэт-ы" gloss="poet-DIR.PL" trans_en="poet" trans_ru="поэт"></ana>-поэты</w>
 <w><ana lex="поэто" gr="N,m,dir,pl" parts="поэт-э" gloss="poet-DIR.PL" trans_en="poet" trans_ru="поэт"></ana>-поэтэ</w>
@@ -28152,7 +28152,7 @@
 <w><ana lex="взтринскир+пэ" gr="pref,3,sg,pst,self" parts="вс-трэнскир-д-я=пэ" gloss="PREF-shake-PST-3SG=self"></ana>встрэнскирдяпэ</w>
 <w><ana lex="взтринскир+пэ" gr="pref,3,sg,hab,self" parts="вс-трэнскир-л-ас=пэ" gloss="PREF-shake-PRS.3SG-HAB=self"></ana>встрэнскирласпэ</w>
 <w><ana lex="взтырд" gr="pref,3,sg,prs" parts="вс-тырд-эла" gloss="PREF-drag-PRS.3SG"></ana><ana lex="встырд" gr="V,pref,3,sg,prs" parts="в-стырд-эла" gloss="PREF-swipe-PRS.3SG"></ana>встырдэла</w>
-<w><ana lex="взха+пэ" gr="pref,2,sg,pst,self" parts="вс-ха-ян=пэ" gloss="PREF-eat-PST=self"></ana><ana lex="всха+пэ" gr="V,pref,2,sg,pst,self" parts="в-сха-ян=пэ" gloss="PREF-eat-PST=self"></ana>всхаянпэ</w>
+<w><ana lex="взха+пэ" gr="pref,2,sg,pst,self" parts="вс-ха-ян=пэ" gloss="PREF-eat-PST.2SG=self"></ana><ana lex="всха+пэ" gr="V,pref,2,sg,pst,self" parts="в-сха-ян=пэ" gloss="PREF-eat-PST.2SG=self"></ana>всхаянпэ</w>
 <w><ana lex="взходин" gr="pref,2,pl,prs" parts="вс-ход-эн" gloss="PREF-walk-PRS.2PL"></ana><ana lex="взходин" gr="pref,3,pl,prs" parts="вс-ход-эн" gloss="PREF-walk-PRS.3PL"></ana><ana lex="взходин" gr="pref,pl,imp" parts="вс-ход-эн" gloss="PREF-walk-2PL"></ana>всходэн</w>
 <w><ana lex="взхрапин" gr="pref,3,sg,pst" parts="вс-храпин-д-я" gloss="PREF-snore-PST-3SG"></ana>всхрапиндя</w>
 <w><ana lex="взчюнгард" gr="pref,3,sg,pst" parts="вс-чюнгард-ы-я" gloss="PREF-spit-PST-3SG"></ana>всчюнгардыя</w>
@@ -28640,7 +28640,7 @@
 <w><ana lex="выхачкир" gr="V,pref,2,sg,prs" parts="вы-хачкир-эс" gloss="PREF-burn-PRS.2SG"></ana><ana lex="выхачкирэл" gr="V,2,sg,prs" parts="выхачкир-эс" gloss="burn_out-PRS.2SG" trans_en="burn out" trans_ru="выжечь"></ana>выхачкирэс</w>
 <w><ana lex="выхачкир" gr="V,pref,2,pl,pst" parts="вы-хачькир-д-э" gloss="PREF-burn-PST-2PL"></ana><ana lex="выхачкир" gr="V,pref,3,pl,pst" parts="вы-хачькир-д-э" gloss="PREF-burn-PST-3PL"></ana>выхачькирдэ</w>
 <w><ana lex="выхачкир" gr="V,pref,3,sg,prs" parts="вы-хачькир-эл" gloss="PREF-burn-PRS.3SG"></ana>выхачькирэл</w>
-<w><ana lex="выха" gr="V,pref,3,sg,pst" parts="вы-ха-я" gloss="PREF-eat-PST"></ana>выхая</w>
+<w><ana lex="выха" gr="V,pref,3,sg,pst" parts="вы-ха-я" gloss="PREF-eat-PST.3SG"></ana>выхая</w>
 <w><ana lex="выхолякир+пэ" gr="V,pref,1,pl,prs,self" parts="вы-холякир-ас=пэ" gloss="PREF-make_angry-PRS.1PL=self"></ana>выхолякираспэ</w>
 <w><ana lex="выхохав" gr="V,pref,3,sg,hab" parts="вы-хохав-эл-ас" gloss="PREF-lie-PRS.3SG-HAB"></ana>выхохавэлас</w>
 <w><ana lex="выхолякир" gr="V,pref,2,pl,pst" parts="вы-хылякир-д-э" gloss="PREF-make_angry-PST-2PL"></ana><ana lex="выхолякир" gr="V,pref,3,pl,pst" parts="вы-хылякир-д-э" gloss="PREF-make_angry-PST-3PL"></ana>выхылякирдэ</w>
@@ -29233,7 +29233,7 @@
 <w><ana lex="дэл+пэ" gr="V,1,pl,prs,self" parts="д-ас=пэ" gloss="give-PRS.1PL=self" trans_en="give" trans_ru="давать"></ana>даспэ</w>
 <w><ana lex="дай+то" gr="N,f,dir,pl,cl" parts="д-а=то" gloss="mother-DIR.PL=INDEF" trans_en="mother" trans_ru="мать"></ana><ana lex="дай+то" gr="N,f,dir,sg,cl" parts="да=то" gloss="mother=INDEF" trans_en="mother" trans_ru="мать"></ana><ana lex="ди+то" gr="N,m,dir,pl,cl" parts="д-а=то" gloss="soul-DIR.PL=INDEF" trans_en="soul" trans_ru="душа"></ana><ana lex="ди+то" gr="N,voc,sg,m,cl" parts="д-а=то" gloss="soul-VOC.SG=INDEF" trans_en="soul" trans_ru="душа"></ana>дато</w>
 <w><ana lex="адатыр" gr="Adv" parts="датыр" gloss="from_here" trans_en="from_here" trans_ru="отсюда"></ana><ana lex="дай" gr="N,f,abl,sg" parts="д-атыр" gloss="mother-ABL.SG" trans_en="mother" trans_ru="мать"></ana>датыр-</w>
-<w><ana lex="доха" gr="pref,3,sg,pst" parts="да-ха-я" gloss="PREF-eat-PST"></ana>дахая</w>
+<w><ana lex="доха" gr="pref,3,sg,pst" parts="да-ха-я" gloss="PREF-eat-PST.3SG"></ana>дахая</w>
 <w><ana lex="дайёр" gr="N,dim,f,obl,sg,ins" parts="да-ёр-ья-са" gloss="mother-DIM-F.OBL.SG-INS"></ana><ana lex="дайёр" gr="N,dim,f,sg,ins" parts="да-ёр-ьяса" gloss="mother-DIM-INS.SG"></ana>даёрьяса</w>
 <w><ana lex="двигателё" gr="N,m,sg,ins" parts="двигател-ёса" gloss="engine-INS.SG" trans_en="engine" trans_ru="двигатель"></ana>двигателёса</w>
 <w><ana lex="двигинд+пэ" gr="ptcp,dir,pl,self" parts="двигин-дл-э=пэ" gloss="move-PTCP-DIR.PL=self"></ana><ana lex="двигинд+пэ" gr="ptcp,obl,self" parts="двигин-дл-э=пэ" gloss="move-PTCP-OBL=self"></ana><ana lex="двигинэл+пэ" gr="V,2,pl,pst,self" parts="двигин-дл-э=пэ" gloss="move-PST-2PL=self" trans_en="move" trans_ru="двигать"></ana><ana lex="двигинэл+пэ" gr="V,3,pl,pst,self" parts="двигин-дл-э=пэ" gloss="move-PST-3PL=self" trans_en="move" trans_ru="двигать"></ana>двигиндлэпэ</w>
@@ -29636,7 +29636,7 @@
 <w><ana lex="доха" gr="V,pref,1,pl,prs" parts="до-х-аса" gloss="PREF-eat-PRS.1PL"></ana><ana lex="доха" gr="V,pref,2,sg,prs" parts="до-х-аса" gloss="PREF-eat-PRS.2SG"></ana><ana lex="дохал" gr="V,1,pl,prs" parts="дох-аса" gloss="bother-PRS.1PL" trans_en="bother" trans_ru="надоесть"></ana><ana lex="дохал" gr="V,2,sg,prs" parts="дох-аса" gloss="bother-PRS.2SG" trans_en="bother" trans_ru="надоесть"></ana>дохаса</w>
 <w><ana lex="дохач" gr="V,pref,3,sg,prs" parts="до-хач-ёла" gloss="PREF-burn-PRS.3SG"></ana><ana lex="дохачёл" gr="V,3,sg,prs" parts="дохач-ёла" gloss="burn_down-PRS.3SG" trans_en="burn down" trans_ru="догореть"></ana>дохачёла</w>
 <w><ana lex="дохач" gr="V,pref,2,pl,hab" parts="до-хач-ён-ас" gloss="PREF-burn-PRS.2PL-HAB"></ana><ana lex="дохач" gr="V,pref,3,pl,hab" parts="до-хач-ён-ас" gloss="PREF-burn-PRS.3PL-HAB"></ana><ana lex="дохачёл" gr="V,2,pl,hab" parts="дохач-ён-ас" gloss="burn_down-PRS.2PL-HAB" trans_en="burn down" trans_ru="догореть"></ana><ana lex="дохачёл" gr="V,3,pl,hab" parts="дохач-ён-ас" gloss="burn_down-PRS.3PL-HAB" trans_en="burn down" trans_ru="догореть"></ana>дохачёнас</w>
-<w><ana lex="доха" gr="V,pref,1,sg,pst" parts="до-ха-ём" gloss="PREF-eat-PST"></ana><ana lex="дохал" gr="V,1,sg,pst" parts="доха-ём" gloss="bother-PST" trans_en="bother" trans_ru="надоесть"></ana>дохаём</w>
+<w><ana lex="доха" gr="V,pref,1,sg,pst" parts="до-ха-ём" gloss="PREF-eat-PST.1SG"></ana><ana lex="дохал" gr="V,1,sg,pst" parts="доха-ём" gloss="bother-PST.1SG" trans_en="bother" trans_ru="надоесть"></ana>дохаём</w>
 <w><ana lex="доходо" gr="N,m,obl,sg" parts="доход-ос" gloss="income-OBL.SG" trans_en="income" trans_ru="доход"></ana>доходос</w>
 <w><ana lex="доходин" gr="V,pref,2,sg,prs" parts="до-ход-эса" gloss="PREF-walk-PRS.2SG"></ana>доходэса</w>
 <w><ana lex="дочилав+пэ" gr="V,pref,3,pl,prs,self" parts="до-челав=пэ" gloss="PREF-touch=self"></ana><ana lex="дочилав+пэ" gr="V,pref,sg,imp,self" parts="до-челав=пэ" gloss="PREF-touch=self"></ana>дочелавпэ</w>
@@ -30666,7 +30666,7 @@
 <w><ana lex="захачкир+пэ" gr="V,pref,2,pl,prs,self" parts="за-хачькир-на=пэ" gloss="PREF-burn-PRS.2PL=self"></ana><ana lex="захачкир+пэ" gr="V,pref,3,pl,prs,self" parts="за-хачькир-на=пэ" gloss="PREF-burn-PRS.3PL=self"></ana>захачькирнапэ</w>
 <w><ana lex="захачкир" gr="V,pref,3,sg,prs" parts="за-хачькир-эл" gloss="PREF-burn-PRS.3SG"></ana>захачькирэл</w>
 <w><ana lex="захачкир" gr="V,pref,2,sg,prs" parts="за-хачькир-эс" gloss="PREF-burn-PRS.2SG"></ana>захачькирэс</w>
-<w><ana lex="заха+пэ" gr="V,pref,2,sg,pst,self" parts="за-ха-ян=пэ" gloss="PREF-eat-PST=self"></ana>захаянпэ</w>
+<w><ana lex="заха+пэ" gr="V,pref,2,sg,pst,self" parts="за-ха-ян=пэ" gloss="PREF-eat-PST.2SG=self"></ana>захаянпэ</w>
 <w><ana lex="захлопин" gr="V,pref,3,pl,prs" parts="за-хлопин-э" gloss="PREF-clap-PRS.3PL"></ana><ana lex="захлопин" gr="V,pref,sg,imp" parts="за-хлопин-э" gloss="PREF-clap-IMP.SG"></ana>захлопинэ</w>
 <w><ana lex="захач" gr="V,pref,3,sg,pst" parts="за-хэч-и-я" gloss="PREF-burn-PST-3SG"></ana>захэчия</w>
 <w><ana lex="зацэпин" gr="V,pref,1,sg,prs" parts="за-цэпин-ава" gloss="PREF-hook-PRS.1SG"></ana>зацэпинава</w>
@@ -35591,7 +35591,7 @@
 <w><ana lex="подхачкир" gr="V,pref,1,sg,prs" parts="под-хачькир-ава" gloss="PREF-burn-PRS.1SG"></ana><ana lex="подхачкирэл" gr="V,1,sg,prs" parts="подхачькир-ава" gloss="set_on_fire-PRS.1SG" trans_en="set on fire" trans_ru="поджечь"></ana>подхачькирава</w>
 <w><ana lex="подхачкир" gr="V,pref,1,sg,pst" parts="под-хачькир-д-ём" gloss="PREF-burn-PST-1SG"></ana><ana lex="подхачкирэл" gr="V,1,sg,pst" parts="подхачькир-д-ём" gloss="set_on_fire-PST-1SG" trans_en="set on fire" trans_ru="поджечь"></ana>подхачькирдём</w>
 <w><ana lex="подхачкир" gr="V,pref,2,sg,prs" parts="под-хачькир-эс" gloss="PREF-burn-PRS.2SG"></ana><ana lex="подхачкирэл" gr="V,2,sg,prs" parts="подхачькир-эс" gloss="set_on_fire-PRS.2SG" trans_en="set on fire" trans_ru="поджечь"></ana>подхачькирэс</w>
-<w><ana lex="подха" gr="V,pref,1,pl,pst" parts="под-ха-ям" gloss="PREF-eat-PST"></ana>подхаям</w>
+<w><ana lex="подха" gr="V,pref,1,pl,pst" parts="под-ха-ям" gloss="PREF-eat-PST.1PL"></ana>подхаям</w>
 <w><ana lex="подчив" gr="V,pref,2,pl,hab" parts="под-чив-эн-ас" gloss="PREF-put-PRS.2PL-HAB"></ana><ana lex="подчив" gr="V,pref,3,pl,hab" parts="под-чив-эн-ас" gloss="PREF-put-PRS.3PL-HAB"></ana><ana lex="подчивэл" gr="V,2,pl,hab" parts="подчив-эн-ас" gloss="pour-PRS.2PL-HAB" trans_en="pour" trans_ru="подсыпать"></ana><ana lex="подчивэл" gr="V,3,pl,hab" parts="подчив-эн-ас" gloss="pour-PRS.3PL-HAB" trans_en="pour" trans_ru="подсыпать"></ana>подчивэнас</w>
 <w><ana lex="подчин" gr="V,pref,3,pl,prs" parts="под-чин" gloss="PREF-cut"></ana><ana lex="подчин" gr="V,pref,3,pl,prs" parts="под-чин" gloss="PREF-write"></ana><ana lex="подчин" gr="V,pref,sg,imp" parts="под-чин" gloss="PREF-cut"></ana><ana lex="подчин" gr="V,pref,sg,imp" parts="под-чин" gloss="PREF-write"></ana><ana lex="подчинэл" gr="V,3,pl,prs" parts="подчин" gloss="sign" trans_en="sign" trans_ru="подписать"></ana><ana lex="подчинэл" gr="V,sg,imp" parts="подчин" gloss="sign" trans_en="sign" trans_ru="подписать"></ana>подчин</w>
 <w><ana lex="подчин" gr="V,pref,1,sg,prs" parts="под-чин-ав" gloss="PREF-cut-PRS.1SG"></ana><ana lex="подчин" gr="V,pref,1,sg,prs" parts="под-чин-ав" gloss="PREF-write-PRS.1SG"></ana><ana lex="подчинав" gr="V,caus,3,pl,prs" parts="подчин-ав" gloss="sign-CAUS"></ana><ana lex="подчинав" gr="V,caus,sg,imp" parts="подчин-ав" gloss="sign-CAUS"></ana><ana lex="подчинэл" gr="V,1,sg,prs" parts="подчин-ав" gloss="sign-PRS.1SG" trans_en="sign" trans_ru="подписать"></ana>подчинав</w>
@@ -38328,7 +38328,7 @@
 <w><ana lex="росхач+пэ" gr="pref,3,sg,prs,self" parts="рос-хач-ёла=пэ" gloss="PREF-burn-PRS.3SG=self"></ana><ana lex="росхачёл+пэ" gr="V,3,sg,prs,self" parts="росхач-ёла=пэ" gloss="kindle-PRS.3SG=self" trans_en="kindle" trans_ru="разгореться"></ana>росхачёлапэ</w>
 <w><ana lex="росхач" gr="pref,3,sg,hab" parts="рос-хач-ёл-ас" gloss="PREF-burn-PRS.3SG-HAB"></ana><ana lex="росхачёл" gr="V,3,sg,hab" parts="росхач-ёл-ас" gloss="kindle-PRS.3SG-HAB" trans_en="kindle" trans_ru="разгореться"></ana>росхачёлас</w>
 <w><ana lex="росхач+пэ" gr="pref,2,pl,prs,self" parts="рос-хач-ёна=пэ" gloss="PREF-burn-PRS.2PL=self"></ana><ana lex="росхач+пэ" gr="pref,3,pl,prs,self" parts="рос-хач-ёна=пэ" gloss="PREF-burn-PRS.3PL=self"></ana><ana lex="росхачёл+пэ" gr="V,2,pl,prs,self" parts="росхач-ёна=пэ" gloss="kindle-PRS.2PL=self" trans_en="kindle" trans_ru="разгореться"></ana><ana lex="росхачёл+пэ" gr="V,3,pl,prs,self" parts="росхач-ёна=пэ" gloss="kindle-PRS.3PL=self" trans_en="kindle" trans_ru="разгореться"></ana>росхачёнапэ</w>
-<w><ana lex="росха" gr="pref,3,sg,pst" parts="рос-ха-я" gloss="PREF-eat-PST"></ana>росхая</w>
+<w><ana lex="росха" gr="pref,3,sg,pst" parts="рос-ха-я" gloss="PREF-eat-PST.3SG"></ana>росхая</w>
 <w><ana lex="росхоляс" gr="pref,2,pl,prs" parts="рос-холяс-он" gloss="PREF-be_angry-PRS.2PL"></ana><ana lex="росхоляс" gr="pref,3,pl,prs" parts="рос-холяс-он" gloss="PREF-be_angry-PRS.3PL"></ana><ana lex="росхоляс" gr="pref,pl,imp" parts="рос-холяс-он" gloss="PREF-be_angry-2PL"></ana>росхолясон</w>
 <w><ana lex="росчив+пэ" gr="pref,2,pl,pst,self" parts="рос-чи-д-э=пэ" gloss="PREF-put-PST-2PL=self"></ana><ana lex="росчив+пэ" gr="pref,3,pl,pst,self" parts="рос-чи-д-э=пэ" gloss="PREF-put-PST-3PL=self"></ana>росчидэпэ</w>
 <w><ana lex="росчин" gr="pref,1,sg,prs" parts="рос-чин-ав" gloss="PREF-cut-PRS.1SG"></ana><ana lex="росчин" gr="pref,1,sg,prs" parts="рос-чин-ав" gloss="PREF-write-PRS.1SG"></ana><ana lex="росчинав" gr="V,caus,3,pl,prs" parts="росчин-ав" gloss="cut_up-CAUS"></ana><ana lex="росчинав" gr="V,caus,sg,imp" parts="росчин-ав" gloss="cut_up-CAUS"></ana><ana lex="росчинэл" gr="V,1,sg,prs" parts="росчин-ав" gloss="cut_up-PRS.1SG" trans_en="cut up" trans_ru="разрезать"></ana>росчинав</w>
@@ -39630,7 +39630,7 @@
 <w><ana lex="товаро" gr="N,m,gen,sg,f,dir" parts="товар-оскир-и" gloss="goods-GEN.SG-F.DIR.SG" trans_en="goods" trans_ru="товар"></ana>товароскири</w>
 <w><ana lex="тэвэрытк" gr="N,adj,dir,pl" parts="товэр-ытк-а" gloss="axe-ADJ-DIR.PL"></ana>товэрытка</w>
 <w><ana lex="тэвэр" gr="N,m,gen,sg,dir" parts="товэр-эскир-о" gloss="axe-GEN.SG-M.DIR.SG" trans_en="axe" trans_ru="топор"></ana>товэрэскиро</w>
-<w><ana lex="то+же" gr="Conj" parts="то=ж" gloss="so=PART" trans_en="so" trans_ru="то"></ana><ana lex="то+же" gr="cl" parts="то=ж" gloss="INDEF=PART" trans_en="some" trans_ru="то"></ana>тож</w>
+<w><ana lex="то+же" gr="Conj,cl" parts="то=ж" gloss="so=PART" trans_en="so" trans_ru="то"></ana><ana lex="то+же" gr="cl" parts="то=ж" gloss="INDEF=PART" trans_en="some" trans_ru="то"></ana>тож</w>
 <w><ana lex="токо+бы" gr="N,m,dir,sg,cl" parts="ток-о=-бы" gloss="current-DIR.SG=PART" trans_en="current" trans_ru="ток"></ana>токо-бы</w>
 <w><ana lex="токо" gr="N,m,dir,pl" parts="ток-э" gloss="current-DIR.PL" trans_en="current" trans_ru="ток"></ana>токэ</w>
 <w><ana lex="токо" gr="N,m,abl,pl" parts="ток-эндыр" gloss="current-ABL.PL" trans_en="current" trans_ru="ток"></ana>токэндыр</w>
@@ -40398,7 +40398,7 @@
 <w><ana lex="утырд" gr="V,pref,3,sg,pst" parts="у-тэрд-ы-я" gloss="PREF-drag-PST-3SG"></ana><ana lex="утэрд" gr="V,pref,3,sg,pst" parts="у-тэрд-ы-я" gloss="PREF-become-PST-3SG"></ana><ana lex="утэрдёл" gr="V,3,sg,pst" parts="утэрд-ы-я" gloss="resist-PST-3SG" trans_en="resist" trans_ru="устоять"></ana>утэрдыя</w>
 <w><ana lex="утэрдякир+пэ" gr="V,pref,3,sg,prs,self" parts="у-тэрдякир-эл=пэ" gloss="PREF-stop-PRS.3SG=self"></ana>утэрдякирэлпэ</w>
 <w><ana lex="утэрд" gr="V,pref,2,pl,prs" parts="у-тэрд-ёна" gloss="PREF-become-PRS.2PL"></ana><ana lex="утэрд" gr="V,pref,3,pl,prs" parts="у-тэрд-ёна" gloss="PREF-become-PRS.3PL"></ana><ana lex="утэрдёл" gr="V,2,pl,prs" parts="утэрд-ёна" gloss="resist-PRS.2PL" trans_en="resist" trans_ru="устоять"></ana><ana lex="утэрдёл" gr="V,3,pl,prs" parts="утэрд-ёна" gloss="resist-PRS.3PL" trans_en="resist" trans_ru="устоять"></ana>утэрдёна</w>
-<w><ana lex="уха+пэ" gr="V,pref,1,sg,pst,self" parts="у-ха-ём=пэ" gloss="PREF-eat-PST=self"></ana>ухаёмпэ</w>
+<w><ana lex="уха+пэ" gr="V,pref,1,sg,pst,self" parts="у-ха-ём=пэ" gloss="PREF-eat-PST.1SG=self"></ana>ухаёмпэ</w>
 <w><ana lex="ухтав" gr="V,caus,1,pl,prs" parts="ухт-ав-ас" gloss="jump-CAUS-PRS.1PL"></ana><ana lex="ухтэл" gr="V,1,sg,hab" parts="ухт-ав-ас" gloss="jump-PRS.1SG-HAB" trans_en="jump" trans_ru="прыгать"></ana>ухтавас</w>
 <w><ana lex="ухтэл" gr="V,1,pl,prs" parts="ухт-ас" gloss="jump-PRS.1PL" trans_en="jump" trans_ru="прыгать"></ana>ухтас</w>
 <w><ana lex="ухтл" gr="V,ptcp,dir,pl" parts="ухт-л-э" gloss="jump-PTCP-DIR.PL"></ana><ana lex="ухтл" gr="V,ptcp,obl" parts="ухт-л-э" gloss="jump-PTCP-OBL"></ana><ana lex="ухтэл" gr="V,2,pl,pst" parts="ухт-л-э" gloss="jump-PST-2PL" trans_en="jump" trans_ru="прыгать"></ana><ana lex="ухтэл" gr="V,3,pl,pst" parts="ухт-л-э" gloss="jump-PST-3PL" trans_en="jump" trans_ru="прыгать"></ana>ухтлэ</w>
